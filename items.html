@@ -3,154 +3,126 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Items and prices · Player guide</title>
+<title>Items · Player guide</title>
 <link rel="icon" href="pictures/turnip.png" />
 <link rel="stylesheet" href="style.css" />
+<script src="search.js" defer></script>
 </head>
 <body>
 <header>
 <p class="title">Player guide</p>
+<search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/items.html">日本語</a></p>
 </header>
 <nav><a href="index.html">Getting started</a>
+<a href="how.html">How to</a>
 <a href="crops.html">Crops</a>
-<a href="items.html" aria-current="page">Items and prices</a>
+<a href="items.html" aria-current="page">Items</a>
 <a href="bay.html">The bay</a>
 <a href="weather.html">Weather</a>
 <a href="shop.html">The shop</a>
 <a href="people.html">People</a>
 <a href="quests.html">Quests</a></nav>
 <main>
-<h1>Items and prices</h1>
-<section><h2>Crops</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/turnip.png" alt="" />Turnip</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cabbage.png" alt="" />Cabbage</span></th><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/radish.png" alt="" />Radish</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/yomogi.png" alt="" />Mugwort</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cucumber.png" alt="" />Cucumber</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/eggplant.png" alt="" />Eggplant</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/watermelon.png" alt="" />Watermelon</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/soybeans.png" alt="" />Soybeans</span></th><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/shiso.png" alt="" />Shiso</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sweet_potato.png" alt="" />Sweet potato</span></th><td><span class="yen">¥100</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/daikon.png" alt="" />Daikon</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/spinach.png" alt="" />Spinach</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/komatsuna.png" alt="" />Komatsuna</span></th><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/negi.png" alt="" />Negi</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/wheat.png" alt="" />Wheat</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/strawberry.png" alt="" />Strawberry</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cherry.png" alt="" />Cherry</span></th><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/loquat.png" alt="" />Loquat</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/mulberry.png" alt="" />Mulberry</span></th><td><span class="yen">¥10</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/persimmon.png" alt="" />Persimmon</span></th><td><span class="yen">¥30</span></td></tr>
-</tbody></table></div>
+<h1>Items</h1>
+<p class="jumps"><a href="crops.html">Crops</a>
+<a href="crops.html#fruit">Fruit</a>
+<a href="#from_the_sea">From the sea</a>
+<a href="#grilled">Grilled</a>
+<a href="#dried_tea_and_salt">Dried, tea and salt</a>
+<a href="#pickles_and_wine">Pickles and wine</a>
+<a href="#made_by_hand">Made by hand</a>
+<a href="#found_and_gathered">Found and gathered</a>
+<a href="#litter">Litter</a></p>
+<section id="from_the_sea"><h2>From the sea</h2>
+<div class="tiles"><a class="tile" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_kelp.html"><img src="pictures/kelp.png" alt="" /><span>Kelp</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span><span class="yen">¥50</span></a>
+<a class="tile" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span><span class="yen">¥120</span></a>
+<a class="tile" href="item_crab.html"><img src="pictures/crab.png" alt="" /><span>Crab</span><span class="yen">¥110</span></a>
+<a class="tile" href="item_lobster.html"><img src="pictures/lobster.png" alt="" /><span>Spiny lobster</span><span class="yen">¥300</span></a></div>
 </section>
-<section><h2>From the sea</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/wakame.png" alt="" />Wakame</span></th><td><span class="yen">¥25</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/kelp.png" alt="" />Kelp</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sea_urchin.png" alt="" />Sea urchin</span></th><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sazae.png" alt="" />Turban snail</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/asari.png" alt="" />Asari clams</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/oyster.png" alt="" />Oyster</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/aigo.png" alt="" />Rabbitfish</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/kurodai.png" alt="" />Black sea bream</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/octopus.png" alt="" />Octopus</span></th><td><span class="yen">¥120</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/crab.png" alt="" />Crab</span></th><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/lobster.png" alt="" />Spiny lobster</span></th><td><span class="yen">¥300</span></td></tr>
-</tbody></table></div>
+<section id="grilled"><h2>Grilled</h2>
+<div class="tiles"><a class="tile" href="item_turnip.html"><img src="pictures/grilled_turnip.png" alt="" /><span>Grilled turnip</span><span class="yen">¥50</span></a>
+<a class="tile" href="item_cabbage.html"><img src="pictures/grilled_cabbage.png" alt="" /><span>Grilled cabbage</span><span class="yen">¥125</span></a>
+<a class="tile" href="item_yomogi.html"><img src="pictures/grilled_yomogi.png" alt="" /><span>Toasted mugwort</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_cucumber.html"><img src="pictures/grilled_cucumber.png" alt="" /><span>Grilled cucumber</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_shiso.html"><img src="pictures/grilled_shiso.png" alt="" /><span>Toasted shiso</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_sweet_potato.html"><img src="pictures/grilled_sweet_potato.png" alt="" /><span>Roasted sweet potato</span><span class="yen">¥150</span></a>
+<a class="tile" href="item_daikon.html"><img src="pictures/grilled_daikon.png" alt="" /><span>Grilled daikon</span><span class="yen">¥105</span></a>
+<a class="tile" href="item_spinach.html"><img src="pictures/grilled_spinach.png" alt="" /><span>Grilled spinach</span><span class="yen">¥65</span></a>
+<a class="tile" href="item_radish.html"><img src="pictures/grilled_radish.png" alt="" /><span>Grilled radish</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_komatsuna.html"><img src="pictures/grilled_komatsuna.png" alt="" /><span>Grilled komatsuna</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_eggplant.html"><img src="pictures/grilled_eggplant.png" alt="" /><span>Grilled eggplant</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_negi.html"><img src="pictures/grilled_negi.png" alt="" /><span>Grilled negi</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_soybeans.html"><img src="pictures/grilled_soybeans.png" alt="" /><span>Roasted soybeans</span><span class="yen">¥155</span></a>
+<a class="tile" href="item_wheat.html"><img src="pictures/grilled_wheat.png" alt="" /><span>Toasted wheat</span><span class="yen">¥195</span></a>
+<a class="tile" href="item_wakame.html"><img src="pictures/grilled_wakame.png" alt="" /><span>Toasted wakame</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_kelp.html"><img src="pictures/grilled_kelp.png" alt="" /><span>Toasted kelp</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="pictures/grilled_sea_urchin.png" alt="" /><span>Grilled sea urchin</span><span class="yen">¥90</span></a>
+<a class="tile" href="item_sazae.html"><img src="pictures/grilled_sazae.png" alt="" /><span>Grilled turban snail</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_asari.html"><img src="pictures/grilled_asari.png" alt="" /><span>Grilled asari clams</span><span class="yen">¥35</span></a>
+<a class="tile" href="item_oyster.html"><img src="pictures/grilled_oyster.png" alt="" /><span>Grilled oyster</span><span class="yen">¥80</span></a>
+<a class="tile" href="item_aigo.html"><img src="pictures/grilled_aigo.png" alt="" /><span>Grilled rabbitfish</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_kurodai.html"><img src="pictures/grilled_kurodai.png" alt="" /><span>Salt-grilled sea bream</span><span class="yen">¥195</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/grilled_octopus.png" alt="" /><span>Grilled octopus</span><span class="yen">¥170</span></a>
+<a class="tile" href="item_crab.html"><img src="pictures/grilled_crab.png" alt="" /><span>Grilled crab</span><span class="yen">¥155</span></a>
+<a class="tile" href="item_lobster.html"><img src="pictures/grilled_lobster.png" alt="" /><span>Grilled spiny lobster</span><span class="yen">¥420</span></a>
+<a class="tile" href="item_scorched.html"><img src="pictures/scorched.png" alt="" /><span>Scorched food</span><span class="yen">¥1</span></a></div>
 </section>
-<section><h2>Grilled</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_turnip.png" alt="" />Grilled turnip</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_cabbage.png" alt="" />Grilled cabbage</span></th><td><span class="yen">¥125</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_yomogi.png" alt="" />Toasted mugwort</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_cucumber.png" alt="" />Grilled cucumber</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_shiso.png" alt="" />Toasted shiso</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_sweet_potato.png" alt="" />Roasted sweet potato</span></th><td><span class="yen">¥150</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_daikon.png" alt="" />Grilled daikon</span></th><td><span class="yen">¥105</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_spinach.png" alt="" />Grilled spinach</span></th><td><span class="yen">¥65</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_radish.png" alt="" />Grilled radish</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_komatsuna.png" alt="" />Grilled komatsuna</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_eggplant.png" alt="" />Grilled eggplant</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_negi.png" alt="" />Grilled negi</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_soybeans.png" alt="" />Roasted soybeans</span></th><td><span class="yen">¥155</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_wheat.png" alt="" />Toasted wheat</span></th><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_wakame.png" alt="" />Toasted wakame</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_kelp.png" alt="" />Toasted kelp</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_sea_urchin.png" alt="" />Grilled sea urchin</span></th><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_sazae.png" alt="" />Grilled turban snail</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_asari.png" alt="" />Grilled asari clams</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_oyster.png" alt="" />Grilled oyster</span></th><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_aigo.png" alt="" />Grilled rabbitfish</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_kurodai.png" alt="" />Salt-grilled sea bream</span></th><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_octopus.png" alt="" />Grilled octopus</span></th><td><span class="yen">¥170</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_crab.png" alt="" />Grilled crab</span></th><td><span class="yen">¥155</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/grilled_lobster.png" alt="" />Grilled spiny lobster</span></th><td><span class="yen">¥420</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/scorched.png" alt="" />Scorched food</span></th><td><span class="yen">¥1</span></td></tr>
-</tbody></table></div>
+<section id="dried_tea_and_salt"><h2>Dried, tea and salt</h2>
+<div class="tiles"><a class="tile" href="item_wakame.html"><img src="pictures/dried_wakame.png" alt="" /><span>Dried wakame</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_kelp.html"><img src="pictures/dried_kelp.png" alt="" /><span>Dried kelp</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_aigo.html"><img src="pictures/dried_aigo.png" alt="" /><span>Dried rabbitfish</span><span class="yen">¥80</span></a>
+<a class="tile" href="item_kurodai.html"><img src="pictures/dried_kurodai.png" alt="" /><span>Dried sea bream</span><span class="yen">¥260</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/dried_octopus.png" alt="" /><span>Dried octopus</span><span class="yen">¥360</span></a>
+<a class="tile" href="item_daikon.html"><img src="pictures/dried_daikon.png" alt="" /><span>Dried daikon strips</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_sweet_potato.html"><img src="pictures/dried_sweet_potato.png" alt="" /><span>Dried sweet potato</span><span class="yen">¥200</span></a>
+<a class="tile" href="item_yomogi.html"><img src="pictures/dried_yomogi.png" alt="" /><span>Mugwort tea leaves</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_shiso.html"><img src="pictures/dried_shiso.png" alt="" /><span>Shiso tea leaves</span><span class="yen">¥95</span></a>
+<a class="tile" href="item_yomogi.html"><img src="pictures/yomogi_tea.png" alt="" /><span>Mugwort tea</span><span class="yen">¥115</span></a>
+<a class="tile" href="item_shiso.html"><img src="pictures/shiso_tea.png" alt="" /><span>Shiso tea</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_sea_salt.html"><img src="pictures/sea_salt.png" alt="" /><span>Sea salt</span><span class="yen">¥90</span></a></div>
 </section>
-<section><h2>Dried, tea and salt</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_wakame.png" alt="" />Dried wakame</span></th><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_kelp.png" alt="" />Dried kelp</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_aigo.png" alt="" />Dried rabbitfish</span></th><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_kurodai.png" alt="" />Dried sea bream</span></th><td><span class="yen">¥260</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_octopus.png" alt="" />Dried octopus</span></th><td><span class="yen">¥360</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_daikon.png" alt="" />Dried daikon strips</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_sweet_potato.png" alt="" />Dried sweet potato</span></th><td><span class="yen">¥200</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_yomogi.png" alt="" />Mugwort tea leaves</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dried_shiso.png" alt="" />Shiso tea leaves</span></th><td><span class="yen">¥95</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/yomogi_tea.png" alt="" />Mugwort tea</span></th><td><span class="yen">¥115</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/shiso_tea.png" alt="" />Shiso tea</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sea_salt.png" alt="" />Sea salt</span></th><td><span class="yen">¥90</span></td></tr>
-</tbody></table></div>
+<section id="pickles_and_wine"><h2>Pickles and wine</h2>
+<div class="tiles"><a class="tile" href="item_daikon.html"><img src="pictures/pickled_daikon.png" alt="" /><span>Pickled daikon</span><span class="yen">¥125</span></a>
+<a class="tile" href="item_cucumber.html"><img src="pictures/pickled_cucumber.png" alt="" /><span>Pickled cucumber</span><span class="yen">¥95</span></a>
+<a class="tile" href="item_turnip.html"><img src="pictures/pickled_turnip.png" alt="" /><span>Pickled turnip</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_cabbage.html"><img src="pictures/pickled_cabbage.png" alt="" /><span>Pickled cabbage</span><span class="yen">¥150</span></a>
+<a class="tile" href="item_cherry.html"><img src="pictures/cherry_wine.png" alt="" /><span>Cherry wine</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_loquat.html"><img src="pictures/loquat_wine.png" alt="" /><span>Loquat wine</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_mulberry.html"><img src="pictures/mulberry_wine.png" alt="" /><span>Mulberry wine</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_persimmon.html"><img src="pictures/persimmon_wine.png" alt="" /><span>Persimmon wine</span><span class="yen">¥1,500</span></a></div>
 </section>
-<section><h2>Made by hand</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Needs</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/chest.png" alt="" />Chest</span></th><td>Wood ×12</td><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/straw_tent.png" alt="" />Straw tent</span></th><td>Straw ×1<br />Plant fibre ×1</td><td><span class="yen">¥3</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/rope.png" alt="" />Rope</span></th><td>Plant fibre ×15</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/rain_barrel.png" alt="" />Rain barrel</span></th><td>Wood ×8</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/pipe.png" alt="" />Bamboo pipe</span> ×2</th><td>Wood ×1</td><td><span class="yen">¥1</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/andon.png" alt="" />Standing paper lantern</span></th><td>Wood ×2</td><td><span class="yen">¥5</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/oyster_reef.png" alt="" />Oyster reef</span></th><td>Oyster shell ×6</td><td><span class="yen">¥30</span></td></tr>
-</tbody></table></div>
+<section id="made_by_hand"><h2>Made by hand</h2>
+<div class="tiles"><a class="tile" href="item_chest.html"><img src="pictures/chest.png" alt="" /><span>Chest</span><span class="yen">¥15</span></a>
+<a class="tile" href="item_straw_tent.html"><img src="pictures/straw_tent.png" alt="" /><span>Straw tent</span><span class="yen">¥3</span></a>
+<a class="tile" href="item_rope.html"><img src="pictures/rope.png" alt="" /><span>Rope</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_rain_barrel.html"><img src="pictures/rain_barrel.png" alt="" /><span>Rain barrel</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_pipe.html"><img src="pictures/pipe.png" alt="" /><span>Bamboo pipe</span><span class="yen">¥1</span></a>
+<a class="tile" href="item_andon.html"><img src="pictures/andon.png" alt="" /><span>Standing paper lantern</span><span class="yen">¥5</span></a>
+<a class="tile" href="item_oyster_reef.html"><img src="pictures/oyster_reef.png" alt="" /><span>Oyster reef</span><span class="yen">¥30</span></a></div>
 </section>
-<section><h2>Found and gathered</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/wood.png" alt="" />Wood</span></th><td><span class="yen">¥3</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/stone.png" alt="" />Stone</span></th><td><span class="yen">¥8</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/fibre.png" alt="" />Plant fibre</span></th><td><span class="yen">¥1</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/shell.png" alt="" />Seashell</span></th><td><span class="yen">¥6</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sea_glass.png" alt="" />Sea glass</span></th><td><span class="yen">¥18</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/glass_float.png" alt="" />Glass float</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/oyster_shell.png" alt="" />Oyster shell</span></th><td><span class="yen">¥4</span></td></tr>
-</tbody></table></div>
+<section id="found_and_gathered"><h2>Found and gathered</h2>
+<div class="tiles"><a class="tile" href="item_wood.html"><img src="pictures/wood.png" alt="" /><span>Wood</span><span class="yen">¥3</span></a>
+<a class="tile" href="item_stone.html"><img src="pictures/stone.png" alt="" /><span>Stone</span><span class="yen">¥8</span></a>
+<a class="tile" href="item_fibre.html"><img src="pictures/fibre.png" alt="" /><span>Plant fibre</span><span class="yen">¥1</span></a>
+<a class="tile" href="item_shell.html"><img src="pictures/shell.png" alt="" /><span>Seashell</span><span class="yen">¥6</span></a>
+<a class="tile" href="item_sea_glass.html"><img src="pictures/sea_glass.png" alt="" /><span>Sea glass</span><span class="yen">¥18</span></a>
+<a class="tile" href="item_glass_float.html"><img src="pictures/glass_float.png" alt="" /><span>Glass float</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_oyster_shell.html"><img src="pictures/oyster_shell.png" alt="" /><span>Oyster shell</span><span class="yen">¥4</span></a></div>
 </section>
-<section><h2>Litter</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">Name</th><th scope="col">Sells</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/plastic_bottle.png" alt="" />Plastic bottle</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/driftwood.png" alt="" />Driftwood</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/old_net.png" alt="" />Old net</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/lost_sandal.png" alt="" />Lost sandal</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/dented_can.png" alt="" />Dented can</span></th><td><span class="yen">¥2</span></td></tr>
-</tbody></table></div>
+<section id="litter"><h2>Litter</h2>
+<div class="tiles"><a class="tile" href="item_plastic_bottle.html"><img src="pictures/plastic_bottle.png" alt="" /><span>Plastic bottle</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_driftwood.html"><img src="pictures/driftwood.png" alt="" /><span>Driftwood</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_old_net.html"><img src="pictures/old_net.png" alt="" /><span>Old net</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_lost_sandal.html"><img src="pictures/lost_sandal.png" alt="" /><span>Lost sandal</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_dented_can.html"><img src="pictures/dented_can.png" alt="" /><span>Dented can</span><span class="yen">¥2</span></a></div>
 </section>
 </main>
 </body>

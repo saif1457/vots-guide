@@ -6,13 +6,16 @@
 <title>物とねだん · あそびかたガイド</title>
 <link rel="icon" href="../pictures/turnip.png" />
 <link rel="stylesheet" href="../style.css" />
+<script src="search.js" defer></script>
 </head>
 <body>
 <header>
 <p class="title">あそびかたガイド</p>
+<search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../items.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
 <nav><a href="index.html">はじめに</a>
+<a href="how.html">やりかた</a>
 <a href="crops.html">作物</a>
 <a href="items.html" aria-current="page">物とねだん</a>
 <a href="bay.html">海</a>
@@ -22,135 +25,104 @@
 <a href="quests.html">たのみ</a></nav>
 <main>
 <h1>物とねだん</h1>
-<section><h2>作物</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/turnip.png" alt="" />カブ</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/cabbage.png" alt="" />キャベツ</span></th><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/radish.png" alt="" />ラディッシュ</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/yomogi.png" alt="" />ヨモギ</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/cucumber.png" alt="" />キュウリ</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/eggplant.png" alt="" />ナス</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/watermelon.png" alt="" />スイカ</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/soybeans.png" alt="" />ダイズ</span></th><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/shiso.png" alt="" />シソ</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/sweet_potato.png" alt="" />サツマイモ</span></th><td><span class="yen">¥100</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/daikon.png" alt="" />大根</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/spinach.png" alt="" />ほうれん草</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/komatsuna.png" alt="" />コマツナ</span></th><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/negi.png" alt="" />ネギ</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/wheat.png" alt="" />コムギ</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/strawberry.png" alt="" />イチゴ</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/cherry.png" alt="" />サクランボ</span></th><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/loquat.png" alt="" />ビワ</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/mulberry.png" alt="" />クワの実</span></th><td><span class="yen">¥10</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/persimmon.png" alt="" />カキ</span></th><td><span class="yen">¥30</span></td></tr>
-</tbody></table></div>
+<p class="jumps"><a href="crops.html">作物</a>
+<a href="crops.html#fruit">くだもの</a>
+<a href="#from_the_sea">海でとれる物</a>
+<a href="#grilled">焼いた物</a>
+<a href="#dried_tea_and_salt">干した物、お茶、塩</a>
+<a href="#pickles_and_wine">つけ物と果実酒</a>
+<a href="#made_by_hand">手で作る物</a>
+<a href="#found_and_gathered">見つける物</a>
+<a href="#litter">海のごみ</a></p>
+<section id="from_the_sea"><h2>海でとれる物</h2>
+<div class="tiles"><a class="tile" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_kelp.html"><img src="../pictures/kelp.png" alt="" /><span>コンブ</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="../pictures/sea_urchin.png" alt="" /><span>ウニ</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_sazae.html"><img src="../pictures/sazae.png" alt="" /><span>サザエ</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_asari.html"><img src="../pictures/asari.png" alt="" /><span>アサリ</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_oyster.html"><img src="../pictures/oyster.png" alt="" /><span>カキ</span><span class="yen">¥50</span></a>
+<a class="tile" href="item_aigo.html"><img src="../pictures/aigo.png" alt="" /><span>アイゴ</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_kurodai.html"><img src="../pictures/kurodai.png" alt="" /><span>クロダイ</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span><span class="yen">¥120</span></a>
+<a class="tile" href="item_crab.html"><img src="../pictures/crab.png" alt="" /><span>カニ</span><span class="yen">¥110</span></a>
+<a class="tile" href="item_lobster.html"><img src="../pictures/lobster.png" alt="" /><span>イセエビ</span><span class="yen">¥300</span></a></div>
 </section>
-<section><h2>海でとれる物</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/wakame.png" alt="" />ワカメ</span></th><td><span class="yen">¥25</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/kelp.png" alt="" />コンブ</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/sea_urchin.png" alt="" />ウニ</span></th><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/sazae.png" alt="" />サザエ</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/asari.png" alt="" />アサリ</span></th><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/oyster.png" alt="" />カキ</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/aigo.png" alt="" />アイゴ</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/kurodai.png" alt="" />クロダイ</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/octopus.png" alt="" />タコ</span></th><td><span class="yen">¥120</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/crab.png" alt="" />カニ</span></th><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/lobster.png" alt="" />イセエビ</span></th><td><span class="yen">¥300</span></td></tr>
-</tbody></table></div>
+<section id="grilled"><h2>焼いた物</h2>
+<div class="tiles"><a class="tile" href="item_turnip.html"><img src="../pictures/grilled_turnip.png" alt="" /><span>焼きカブ</span><span class="yen">¥50</span></a>
+<a class="tile" href="item_cabbage.html"><img src="../pictures/grilled_cabbage.png" alt="" /><span>焼きキャベツ</span><span class="yen">¥125</span></a>
+<a class="tile" href="item_yomogi.html"><img src="../pictures/grilled_yomogi.png" alt="" /><span>焼きヨモギ</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_cucumber.html"><img src="../pictures/grilled_cucumber.png" alt="" /><span>焼きキュウリ</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_shiso.html"><img src="../pictures/grilled_shiso.png" alt="" /><span>焼きシソ</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_sweet_potato.html"><img src="../pictures/grilled_sweet_potato.png" alt="" /><span>焼きいも</span><span class="yen">¥150</span></a>
+<a class="tile" href="item_daikon.html"><img src="../pictures/grilled_daikon.png" alt="" /><span>焼き大根</span><span class="yen">¥105</span></a>
+<a class="tile" href="item_spinach.html"><img src="../pictures/grilled_spinach.png" alt="" /><span>焼きほうれん草</span><span class="yen">¥65</span></a>
+<a class="tile" href="item_radish.html"><img src="../pictures/grilled_radish.png" alt="" /><span>焼きラディッシュ</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_komatsuna.html"><img src="../pictures/grilled_komatsuna.png" alt="" /><span>焼きコマツナ</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_eggplant.html"><img src="../pictures/grilled_eggplant.png" alt="" /><span>焼きナス</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_negi.html"><img src="../pictures/grilled_negi.png" alt="" /><span>焼きネギ</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_soybeans.html"><img src="../pictures/grilled_soybeans.png" alt="" /><span>いりダイズ</span><span class="yen">¥155</span></a>
+<a class="tile" href="item_wheat.html"><img src="../pictures/grilled_wheat.png" alt="" /><span>焼きコムギ</span><span class="yen">¥195</span></a>
+<a class="tile" href="item_wakame.html"><img src="../pictures/grilled_wakame.png" alt="" /><span>焼きワカメ</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_kelp.html"><img src="../pictures/grilled_kelp.png" alt="" /><span>焼きコンブ</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="../pictures/grilled_sea_urchin.png" alt="" /><span>焼きウニ</span><span class="yen">¥90</span></a>
+<a class="tile" href="item_sazae.html"><img src="../pictures/grilled_sazae.png" alt="" /><span>サザエのつぼ焼き</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_asari.html"><img src="../pictures/grilled_asari.png" alt="" /><span>焼きアサリ</span><span class="yen">¥35</span></a>
+<a class="tile" href="item_oyster.html"><img src="../pictures/grilled_oyster.png" alt="" /><span>焼きガキ</span><span class="yen">¥80</span></a>
+<a class="tile" href="item_aigo.html"><img src="../pictures/grilled_aigo.png" alt="" /><span>焼きアイゴ</span><span class="yen">¥55</span></a>
+<a class="tile" href="item_kurodai.html"><img src="../pictures/grilled_kurodai.png" alt="" /><span>クロダイの塩焼き</span><span class="yen">¥195</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/grilled_octopus.png" alt="" /><span>焼きタコ</span><span class="yen">¥170</span></a>
+<a class="tile" href="item_crab.html"><img src="../pictures/grilled_crab.png" alt="" /><span>焼きガニ</span><span class="yen">¥155</span></a>
+<a class="tile" href="item_lobster.html"><img src="../pictures/grilled_lobster.png" alt="" /><span>焼きイセエビ</span><span class="yen">¥420</span></a>
+<a class="tile" href="item_scorched.html"><img src="../pictures/scorched.png" alt="" /><span>こげた食べ物</span><span class="yen">¥1</span></a></div>
 </section>
-<section><h2>焼いた物</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_turnip.png" alt="" />焼きカブ</span></th><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_cabbage.png" alt="" />焼きキャベツ</span></th><td><span class="yen">¥125</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_yomogi.png" alt="" />焼きヨモギ</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_cucumber.png" alt="" />焼きキュウリ</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_shiso.png" alt="" />焼きシソ</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_sweet_potato.png" alt="" />焼きいも</span></th><td><span class="yen">¥150</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_daikon.png" alt="" />焼き大根</span></th><td><span class="yen">¥105</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_spinach.png" alt="" />焼きほうれん草</span></th><td><span class="yen">¥65</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_radish.png" alt="" />焼きラディッシュ</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_komatsuna.png" alt="" />焼きコマツナ</span></th><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_eggplant.png" alt="" />焼きナス</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_negi.png" alt="" />焼きネギ</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_soybeans.png" alt="" />いりダイズ</span></th><td><span class="yen">¥155</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_wheat.png" alt="" />焼きコムギ</span></th><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_wakame.png" alt="" />焼きワカメ</span></th><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_kelp.png" alt="" />焼きコンブ</span></th><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_sea_urchin.png" alt="" />焼きウニ</span></th><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_sazae.png" alt="" />サザエのつぼ焼き</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_asari.png" alt="" />焼きアサリ</span></th><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_oyster.png" alt="" />焼きガキ</span></th><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_aigo.png" alt="" />焼きアイゴ</span></th><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_kurodai.png" alt="" />クロダイの塩焼き</span></th><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_octopus.png" alt="" />焼きタコ</span></th><td><span class="yen">¥170</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_crab.png" alt="" />焼きガニ</span></th><td><span class="yen">¥155</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/grilled_lobster.png" alt="" />焼きイセエビ</span></th><td><span class="yen">¥420</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/scorched.png" alt="" />こげた食べ物</span></th><td><span class="yen">¥1</span></td></tr>
-</tbody></table></div>
+<section id="dried_tea_and_salt"><h2>干した物、お茶、塩</h2>
+<div class="tiles"><a class="tile" href="item_wakame.html"><img src="../pictures/dried_wakame.png" alt="" /><span>干しワカメ</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_kelp.html"><img src="../pictures/dried_kelp.png" alt="" /><span>干しコンブ</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_aigo.html"><img src="../pictures/dried_aigo.png" alt="" /><span>アイゴの干物</span><span class="yen">¥80</span></a>
+<a class="tile" href="item_kurodai.html"><img src="../pictures/dried_kurodai.png" alt="" /><span>クロダイの干物</span><span class="yen">¥260</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/dried_octopus.png" alt="" /><span>干しダコ</span><span class="yen">¥360</span></a>
+<a class="tile" href="item_daikon.html"><img src="../pictures/dried_daikon.png" alt="" /><span>切り干し大根</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_sweet_potato.html"><img src="../pictures/dried_sweet_potato.png" alt="" /><span>干しいも</span><span class="yen">¥200</span></a>
+<a class="tile" href="item_yomogi.html"><img src="../pictures/dried_yomogi.png" alt="" /><span>ヨモギのお茶の葉</span><span class="yen">¥75</span></a>
+<a class="tile" href="item_shiso.html"><img src="../pictures/dried_shiso.png" alt="" /><span>シソのお茶の葉</span><span class="yen">¥95</span></a>
+<a class="tile" href="item_yomogi.html"><img src="../pictures/yomogi_tea.png" alt="" /><span>ヨモギ茶</span><span class="yen">¥115</span></a>
+<a class="tile" href="item_shiso.html"><img src="../pictures/shiso_tea.png" alt="" /><span>シソ茶</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_sea_salt.html"><img src="../pictures/sea_salt.png" alt="" /><span>海の塩</span><span class="yen">¥90</span></a></div>
 </section>
-<section><h2>干した物、お茶、塩</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_wakame.png" alt="" />干しワカメ</span></th><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_kelp.png" alt="" />干しコンブ</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_aigo.png" alt="" />アイゴの干物</span></th><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_kurodai.png" alt="" />クロダイの干物</span></th><td><span class="yen">¥260</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_octopus.png" alt="" />干しダコ</span></th><td><span class="yen">¥360</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_daikon.png" alt="" />切り干し大根</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_sweet_potato.png" alt="" />干しいも</span></th><td><span class="yen">¥200</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_yomogi.png" alt="" />ヨモギのお茶の葉</span></th><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dried_shiso.png" alt="" />シソのお茶の葉</span></th><td><span class="yen">¥95</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/yomogi_tea.png" alt="" />ヨモギ茶</span></th><td><span class="yen">¥115</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/shiso_tea.png" alt="" />シソ茶</span></th><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/sea_salt.png" alt="" />海の塩</span></th><td><span class="yen">¥90</span></td></tr>
-</tbody></table></div>
+<section id="pickles_and_wine"><h2>つけ物と果実酒</h2>
+<div class="tiles"><a class="tile" href="item_daikon.html"><img src="../pictures/pickled_daikon.png" alt="" /><span>大根のつけ物</span><span class="yen">¥125</span></a>
+<a class="tile" href="item_cucumber.html"><img src="../pictures/pickled_cucumber.png" alt="" /><span>キュウリのつけ物</span><span class="yen">¥95</span></a>
+<a class="tile" href="item_turnip.html"><img src="../pictures/pickled_turnip.png" alt="" /><span>カブのつけ物</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_cabbage.html"><img src="../pictures/pickled_cabbage.png" alt="" /><span>キャベツのつけ物</span><span class="yen">¥150</span></a>
+<a class="tile" href="item_cherry.html"><img src="../pictures/cherry_wine.png" alt="" /><span>サクランボ酒</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_loquat.html"><img src="../pictures/loquat_wine.png" alt="" /><span>ビワ酒</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_mulberry.html"><img src="../pictures/mulberry_wine.png" alt="" /><span>クワの実酒</span><span class="yen">¥1,500</span></a>
+<a class="tile" href="item_persimmon.html"><img src="../pictures/persimmon_wine.png" alt="" /><span>カキ酒</span><span class="yen">¥1,500</span></a></div>
 </section>
-<section><h2>手で作る物</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">いる物</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/chest.png" alt="" />木の箱</span></th><td>木材 ×12</td><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/straw_tent.png" alt="" />わらの囲い</span></th><td>わら ×1<br />草のくず ×1</td><td><span class="yen">¥3</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/rope.png" alt="" />ロープ</span></th><td>草のくず ×15</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/rain_barrel.png" alt="" />雨水だる</span></th><td>木材 ×8</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/pipe.png" alt="" />竹のとい</span> ×2</th><td>木材 ×1</td><td><span class="yen">¥1</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/andon.png" alt="" />あんどん</span></th><td>木材 ×2</td><td><span class="yen">¥5</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/oyster_reef.png" alt="" />カキのすみか</span></th><td>カキのから ×6</td><td><span class="yen">¥30</span></td></tr>
-</tbody></table></div>
+<section id="made_by_hand"><h2>手で作る物</h2>
+<div class="tiles"><a class="tile" href="item_chest.html"><img src="../pictures/chest.png" alt="" /><span>木の箱</span><span class="yen">¥15</span></a>
+<a class="tile" href="item_straw_tent.html"><img src="../pictures/straw_tent.png" alt="" /><span>わらの囲い</span><span class="yen">¥3</span></a>
+<a class="tile" href="item_rope.html"><img src="../pictures/rope.png" alt="" /><span>ロープ</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_rain_barrel.html"><img src="../pictures/rain_barrel.png" alt="" /><span>雨水だる</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_pipe.html"><img src="../pictures/pipe.png" alt="" /><span>竹のとい</span><span class="yen">¥1</span></a>
+<a class="tile" href="item_andon.html"><img src="../pictures/andon.png" alt="" /><span>あんどん</span><span class="yen">¥5</span></a>
+<a class="tile" href="item_oyster_reef.html"><img src="../pictures/oyster_reef.png" alt="" /><span>カキのすみか</span><span class="yen">¥30</span></a></div>
 </section>
-<section><h2>見つける物</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/wood.png" alt="" />木材</span></th><td><span class="yen">¥3</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/stone.png" alt="" />石</span></th><td><span class="yen">¥8</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/fibre.png" alt="" />草のくず</span></th><td><span class="yen">¥1</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/shell.png" alt="" />かいがら</span></th><td><span class="yen">¥6</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/sea_glass.png" alt="" />シーグラス</span></th><td><span class="yen">¥18</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/glass_float.png" alt="" />ガラスのうき</span></th><td><span class="yen">¥70</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/oyster_shell.png" alt="" />カキのから</span></th><td><span class="yen">¥4</span></td></tr>
-</tbody></table></div>
+<section id="found_and_gathered"><h2>見つける物</h2>
+<div class="tiles"><a class="tile" href="item_wood.html"><img src="../pictures/wood.png" alt="" /><span>木材</span><span class="yen">¥3</span></a>
+<a class="tile" href="item_stone.html"><img src="../pictures/stone.png" alt="" /><span>石</span><span class="yen">¥8</span></a>
+<a class="tile" href="item_fibre.html"><img src="../pictures/fibre.png" alt="" /><span>草のくず</span><span class="yen">¥1</span></a>
+<a class="tile" href="item_shell.html"><img src="../pictures/shell.png" alt="" /><span>かいがら</span><span class="yen">¥6</span></a>
+<a class="tile" href="item_sea_glass.html"><img src="../pictures/sea_glass.png" alt="" /><span>シーグラス</span><span class="yen">¥18</span></a>
+<a class="tile" href="item_glass_float.html"><img src="../pictures/glass_float.png" alt="" /><span>ガラスのうき</span><span class="yen">¥70</span></a>
+<a class="tile" href="item_oyster_shell.html"><img src="../pictures/oyster_shell.png" alt="" /><span>カキのから</span><span class="yen">¥4</span></a></div>
 </section>
-<section><h2>海のごみ</h2>
-<div class="wide"><table>
-<thead><tr><th scope="col">名前</th><th scope="col">売る</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/plastic_bottle.png" alt="" />ペットボトル</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/driftwood.png" alt="" />流木</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/old_net.png" alt="" />古いあみ</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/lost_sandal.png" alt="" />片方のサンダル</span></th><td><span class="yen">¥2</span></td></tr>
-<tr><th scope="row"><span class="thing"><img src="../pictures/dented_can.png" alt="" />へこんだかん</span></th><td><span class="yen">¥2</span></td></tr>
-</tbody></table></div>
+<section id="litter"><h2>海のごみ</h2>
+<div class="tiles"><a class="tile" href="item_plastic_bottle.html"><img src="../pictures/plastic_bottle.png" alt="" /><span>ペットボトル</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_driftwood.html"><img src="../pictures/driftwood.png" alt="" /><span>流木</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_old_net.html"><img src="../pictures/old_net.png" alt="" /><span>古いあみ</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_lost_sandal.html"><img src="../pictures/lost_sandal.png" alt="" /><span>片方のサンダル</span><span class="yen">¥2</span></a>
+<a class="tile" href="item_dented_can.html"><img src="../pictures/dented_can.png" alt="" /><span>へこんだかん</span><span class="yen">¥2</span></a></div>
 </section>
 </main>
 </body>
