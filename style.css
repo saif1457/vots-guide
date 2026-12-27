@@ -30,14 +30,35 @@ table { width: 100%; border-collapse: collapse; }
 th, td { padding: 6px 16px 6px 0; text-align: left; vertical-align: top; font-weight: 400; }
 thead th { color: #8a5a2c; }
 tbody tr { border-top: 2px solid #d9b274; }
-.thing { display: inline-flex; align-items: flex-start; gap: 12px; }
+.thing { display: inline-flex; vertical-align: top; align-items: flex-start; gap: 12px; }
 .thing img { flex: none; width: 32px; height: 32px; margin-top: 4px; object-fit: contain; }
 .sky { flex: none; width: 40px; height: 40px; background: url("pictures/weather.png") calc(var(--at) * -40px) 0 / auto 100%; }
+.person { display: flex; flex-wrap: wrap; gap: 16px 32px; margin: 0 0 16px; }
+.person > div:last-child { flex: 1 1 300px; }
+.person ul { margin: 0; padding-left: 32px; }
+.face { flex: none; width: 248px; height: 184px; border: 4px solid #8a5a2c; overflow: hidden; }
+.face div { position: relative; width: 60px; height: 44px; transform: scale(4); transform-origin: 0 0; image-rendering: pixelated; }
+.face i { position: absolute; left: 28px; top: 6px; width: 22px; height: 32px; image-rendering: pixelated; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0 0 12px; }
+dt { color: #8a5a2c; }
+dd { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 0; }
+td::first-letter { text-transform: uppercase; }
+details { margin: 0 0 12px; }
+details:last-child, section > details { margin: 0; }
+summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:focus-visible { outline: 4px solid #8a5a2c; }
+section > details > summary { font-family: var(--heavy); }
+.bar { flex: 1; padding: 4px 16px; background: #4a2f14; color: #d9b274; font-family: var(--face); }
+summary:hover .bar { color: #fdf6e3; }
+details[open] > summary .bar { background: none; color: transparent; }
+details[open] > summary { margin-bottom: 12px; }
+h3 { margin: 0 0 8px; font: 32px/40px var(--heavy); }
 .yen { white-space: nowrap; }
 kbd { padding: 0 8px; border: 2px solid #8a7f68; background: #fdf6e3; font: inherit; white-space: nowrap; }
 @media (max-width: 800px) {
   body { padding: 4px; font-size: 16px; line-height: 24px; }
-  h2 { font-size: 16px; line-height: 24px; } h1 { font-size: 32px; line-height: 40px; }
+  h2, h3 { font-size: 16px; line-height: 24px; } h1 { font-size: 32px; line-height: 40px; }
   main { padding: 0; } section { padding: 4px; } th, td { padding-right: 10px; } .thing { gap: 6px; }
   .thing img { width: 16px; height: 16px; } .sky { width: 20px; height: 20px; background-position-x: calc(var(--at) * -20px); }
 }
