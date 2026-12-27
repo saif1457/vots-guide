@@ -6,15 +6,18 @@
 <title>The shop · Player guide</title>
 <link rel="icon" href="pictures/turnip.png" />
 <link rel="stylesheet" href="style.css" />
+<script src="search.js" defer></script>
 </head>
 <body>
 <header>
 <p class="title">Player guide</p>
+<search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/shop.html">日本語</a></p>
 </header>
 <nav><a href="index.html">Getting started</a>
+<a href="how.html">How to</a>
 <a href="crops.html">Crops</a>
-<a href="items.html">Items and prices</a>
+<a href="items.html">Items</a>
 <a href="bay.html">The bay</a>
 <a href="weather.html">Weather</a>
 <a href="shop.html" aria-current="page">The shop</a>
@@ -22,85 +25,91 @@
 <a href="quests.html">Quests</a></nav>
 <main>
 <h1>The shop</h1>
-<section><h2>Watanabe-san's shop</h2>
+<p class="jumps"><a href="#watanabe_sans_shop">Watanabe-san's shop</a>
+<a href="#machines">Machines</a>
+<a href="#for_the_field">For the field</a>
+<a href="#tools">Tools</a>
+<a href="#for_the_bay">For the bay</a>
+<a href="#seed_stall">Seed stall</a></p>
+<section id="watanabe_sans_shop"><h2>Watanabe-san's shop</h2>
 <p>At the west end of the farm. Open from 7:00 to 16:00, and shut in a storm or typhoon.</p>
 </section>
-<section><h2>Machines</h2>
+<section id="machines"><h2>Machines</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/grill.png" alt="" />Yakiniku grill</span></th><td><span class="yen">¥300</span></td><td>He sets it up beside your house. Grill any crop or seafood there.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/drying_rack.png" alt="" />Drying rack</span></th><td><span class="yen">¥500</span></td><td>Hang fish, seaweed or roots on it. A sunny morning dries them.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/salt_pan.png" alt="" />Salt pan</span></th><td><span class="yen">¥400</span></td><td>On sand. Fill it at high tide. Two sunny mornings make salt.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/compost_bin.png" alt="" />Compost bin</span></th><td><span class="yen">¥300</span></td><td>Up to five crops or seafood in. Two days later, five fertilizer for each.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/recycling_bin.png" alt="" />Recycling bin</span></th><td><span class="yen">¥350</span></td><td>E puts in all your litter. By morning, every 5 of the same kind become 1 useful thing.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/rain_barrel.png" alt="" />Rain barrel</span></th><td><span class="yen">¥350</span></td><td>Rain fills it. It feeds pipe beside it, and the can.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/lobster_pot.png" alt="" />Lobster pot</span></th><td><span class="yen">¥350</span></td><td>Goes in deep water, from the shallows, the pier or the boat. Some mornings it holds a catch.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/lightning_rod.png" alt="" />Lightning rod</span></th><td><span class="yen">¥900</span></td><td>In a storm, lightning may strike it and leave fallen fire.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/andon.png" alt="" />Standing paper lantern</span></th><td><span class="yen">¥150</span></td><td>Set it down, and it lights the ground round it at night.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_grill.html"><img src="pictures/grill.png" alt="" /><span>Yakiniku grill</span></a></th><td><span class="yen">¥300</span></td><td>He sets it up beside your house. Grill any crop or seafood there.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_drying_rack.html"><img src="pictures/drying_rack.png" alt="" /><span>Drying rack</span></a></th><td><span class="yen">¥500</span></td><td>Hang fish, seaweed or roots on it. A sunny morning dries them.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_salt_pan.html"><img src="pictures/salt_pan.png" alt="" /><span>Salt pan</span></a></th><td><span class="yen">¥400</span></td><td>On sand. Fill it at high tide. Two sunny mornings make salt.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_compost_bin.html"><img src="pictures/compost_bin.png" alt="" /><span>Compost bin</span></a></th><td><span class="yen">¥300</span></td><td>Up to five crops or seafood in. Two days later, five fertilizer for each.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_recycling_bin.html"><img src="pictures/recycling_bin.png" alt="" /><span>Recycling bin</span></a></th><td><span class="yen">¥350</span></td><td>E puts in all your litter. By morning, every 5 of the same kind become 1 useful thing.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_rain_barrel.html"><img src="pictures/rain_barrel.png" alt="" /><span>Rain barrel</span></a></th><td><span class="yen">¥350</span></td><td>Rain fills it. It feeds pipe beside it, and the can.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_lobster_pot.html"><img src="pictures/lobster_pot.png" alt="" /><span>Lobster pot</span></a></th><td><span class="yen">¥350</span></td><td>Goes in deep water, from the shallows, the pier or the boat. Some mornings it holds a catch.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_lightning_rod.html"><img src="pictures/lightning_rod.png" alt="" /><span>Lightning rod</span></a></th><td><span class="yen">¥900</span></td><td>In a storm, lightning may strike it and leave fallen fire.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_andon.html"><img src="pictures/andon.png" alt="" /><span>Standing paper lantern</span></a></th><td><span class="yen">¥150</span></td><td>Set it down, and it lights the ground round it at night.</td></tr>
 </tbody></table></div>
 </section>
-<section><h2>For the field</h2>
+<section id="for_the_field"><h2>For the field</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/pipe.png" alt="" />Bamboo pipe</span></th><td><span class="yen">¥20</span></td><td>Carries pond or stream water to a sprinkler, so it waters its full ring.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sprinkler.png" alt="" />Sprinkler</span></th><td><span class="yen">¥250</span></td><td>Waters the 8 tiles around it, fed by bamboo pipe. Without pipe, just the 4 beside it.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/big_sprinkler.png" alt="" />Big sprinkler</span></th><td><span class="yen">¥700</span></td><td>Waters 24 tiles, fed by bamboo pipe. Without pipe, just the 8 around it.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/windbreak.png" alt="" />Bamboo windbreak</span></th><td><span class="yen">¥350</span></td><td>Shelters crops on the 8 tiles around it from every storm.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/big_windbreak.png" alt="" />Big bamboo windbreak</span></th><td><span class="yen">¥1,000</span></td><td>Put it on the sea side. Shelters 5 tiles inland of it, 3 wide.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/reed_screen.png" alt="" />Cold frame</span></th><td><span class="yen">¥300</span></td><td>Crops on the 8 tiles around it do not wither when their season ends.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/fertilizer.png" alt="" />Seaweed fertilizer</span></th><td><span class="yen">¥30</span></td><td>One day of growth at once. Once for each crop.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_pipe.html"><img src="pictures/pipe.png" alt="" /><span>Bamboo pipe</span></a></th><td><span class="yen">¥20</span></td><td>Carries pond or stream water to a sprinkler, so it waters its full ring.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_sprinkler.html"><img src="pictures/sprinkler.png" alt="" /><span>Sprinkler</span></a></th><td><span class="yen">¥250</span></td><td>Waters the 8 tiles around it, fed by bamboo pipe. Without pipe, just the 4 beside it.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_big_sprinkler.html"><img src="pictures/big_sprinkler.png" alt="" /><span>Big sprinkler</span></a></th><td><span class="yen">¥700</span></td><td>Waters 24 tiles, fed by bamboo pipe. Without pipe, just the 8 around it.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_windbreak.html"><img src="pictures/windbreak.png" alt="" /><span>Bamboo windbreak</span></a></th><td><span class="yen">¥350</span></td><td>Shelters crops on the 8 tiles around it from every storm.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_big_windbreak.html"><img src="pictures/big_windbreak.png" alt="" /><span>Big bamboo windbreak</span></a></th><td><span class="yen">¥1,000</span></td><td>Put it on the sea side. Shelters 5 tiles inland of it, 3 wide.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_reed_screen.html"><img src="pictures/reed_screen.png" alt="" /><span>Cold frame</span></a></th><td><span class="yen">¥300</span></td><td>Crops on the 8 tiles around it do not wither when their season ends.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_fertilizer.html"><img src="pictures/fertilizer.png" alt="" /><span>Seaweed fertilizer</span></a></th><td><span class="yen">¥30</span></td><td>One day of growth at once. Once for each crop.</td></tr>
 </tbody></table></div>
 </section>
-<section><h2>Tools</h2>
+<section id="tools"><h2>Tools</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/axe.png" alt="" />Bronze axe</span></th><td><span class="yen">¥500</span></td><td>Fells a tree for wood, and clears old stumps.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/pickaxe.png" alt="" />Bronze pickaxe</span></th><td><span class="yen">¥5,000</span></td><td>Breaks boulders and stones for good. Digs up a growing crop.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/landing_net.png" alt="" />Landing net</span></th><td><span class="yen">¥400</span></td><td>Gather in the deep shallows at high tide too.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sack.png" alt="" />Sack</span></th><td><span class="yen">¥400</span></td><td>Worn at the hip. Takes floating litter as you swim.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/lantern.png" alt="" />Paper lantern</span></th><td><span class="yen">¥600</span></td><td>Wear it, and you see much further at night.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/small_pack.png" alt="" />Small backpack</span></th><td><span class="yen">¥1,000</span></td><td>Twelve more slots, for good: 22 in all.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/medium_pack.png" alt="" />Medium backpack</span></th><td><span class="yen">¥4,000</span></td><td>Twelve more slots again, for good: 34 in all.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/large_pack.png" alt="" />Large backpack</span></th><td><span class="yen">¥10,000</span></td><td>The last twelve slots, for good: 46 in all.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_axe.html"><img src="pictures/axe.png" alt="" /><span>Bronze axe</span></a></th><td><span class="yen">¥500</span></td><td>Fells a tree for wood, and clears old stumps.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_pickaxe.html"><img src="pictures/pickaxe.png" alt="" /><span>Bronze pickaxe</span></a></th><td><span class="yen">¥5,000</span></td><td>Breaks boulders and stones for good. Digs up a growing crop.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_landing_net.html"><img src="pictures/landing_net.png" alt="" /><span>Landing net</span></a></th><td><span class="yen">¥400</span></td><td>Gather in the deep shallows at high tide too.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_sack.html"><img src="pictures/sack.png" alt="" /><span>Sack</span></a></th><td><span class="yen">¥400</span></td><td>Worn at the hip. Takes floating litter as you swim.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_lantern.html"><img src="pictures/lantern.png" alt="" /><span>Paper lantern</span></a></th><td><span class="yen">¥600</span></td><td>Wear it, and you see much further at night.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_small_pack.html"><img src="pictures/small_pack.png" alt="" /><span>Small backpack</span></a></th><td><span class="yen">¥1,000</span></td><td>Twelve more slots, for good: 22 in all.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_medium_pack.html"><img src="pictures/medium_pack.png" alt="" /><span>Medium backpack</span></a></th><td><span class="yen">¥4,000</span></td><td>Twelve more slots again, for good: 34 in all.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_large_pack.html"><img src="pictures/large_pack.png" alt="" /><span>Large backpack</span></a></th><td><span class="yen">¥10,000</span></td><td>The last twelve slots, for good: 46 in all.</td></tr>
 </tbody></table></div>
 </section>
-<section><h2>For the bay</h2>
+<section id="for_the_bay"><h2>For the bay</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/eelgrass_shoot.png" alt="" />Eelgrass shoots</span></th><td><span class="yen">¥80</span></td><td>Plant it on an empty tile of the tide flats or shallows.</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/iron.png" alt="" />Iron</span></th><td><span class="yen">¥300</span></td><td>For the waterwheel's bands. Dented cans make it too.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_eelgrass_shoot.html"><img src="pictures/eelgrass_shoot.png" alt="" /><span>Eelgrass shoots</span></a></th><td><span class="yen">¥80</span></td><td>Plant it on an empty tile of the tide flats or shallows.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_iron.html"><img src="pictures/iron.png" alt="" /><span>Iron</span></a></th><td><span class="yen">¥300</span></td><td>For the waterwheel's bands. Dented cans make it too.</td></tr>
 </tbody></table></div>
 </section>
-<section><h2>Seed stall</h2>
+<section id="seed_stall"><h2>Seed stall</h2>
 <p>Nobody minds the stall, so it never shuts. It has seeds for the season you are in, and saplings and straw all year.</p>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/turnip_seeds.png" alt="" />Turnip seeds</span></th><td><span class="yen">¥20</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cabbage_seeds.png" alt="" />Cabbage seeds</span></th><td><span class="yen">¥40</span></td><td>Winter, Spring</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/yomogi_seeds.png" alt="" />Mugwort seeds</span></th><td><span class="yen">¥50</span></td><td>Spring, Summer</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cucumber_seeds.png" alt="" />Cucumber seeds</span></th><td><span class="yen">¥60</span></td><td>Summer</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/shiso_seeds.png" alt="" />Shiso seeds</span></th><td><span class="yen">¥60</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/sweet_potato_seeds.png" alt="" />Sweet potato slips</span></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/daikon_seeds.png" alt="" />Daikon seeds</span></th><td><span class="yen">¥35</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/spinach_seeds.png" alt="" />Spinach seeds</span></th><td><span class="yen">¥25</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/radish_seeds.png" alt="" />Radish seeds</span></th><td><span class="yen">¥10</span></td><td>Spring, Summer</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/komatsuna_seeds.png" alt="" />Komatsuna seeds</span></th><td><span class="yen">¥12</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/eggplant_seeds.png" alt="" />Eggplant seeds</span></th><td><span class="yen">¥70</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/negi_seeds.png" alt="" />Negi seeds</span></th><td><span class="yen">¥60</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/soybeans_seeds.png" alt="" />Soybean seeds</span></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/wheat_seeds.png" alt="" />Wheat seeds</span></th><td><span class="yen">¥30</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/strawberry_seeds.png" alt="" />Strawberry seeds</span></th><td><span class="yen">¥80</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/watermelon_seeds.png" alt="" />Watermelon seeds</span></th><td><span class="yen">¥50</span></td><td>Summer</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/cherry_sapling.png" alt="" />Cherry sapling</span></th><td><span class="yen">¥200</span></td><td>Fruit</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/loquat_sapling.png" alt="" />Loquat sapling</span></th><td><span class="yen">¥300</span></td><td>Fruit</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/mulberry_sapling.png" alt="" />Mulberry sapling</span></th><td><span class="yen">¥150</span></td><td>Fruit</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/persimmon_sapling.png" alt="" />Persimmon sapling</span></th><td><span class="yen">¥400</span></td><td>Fruit</td></tr>
-<tr><th scope="row"><span class="thing"><img src="pictures/straw.png" alt="" />Straw</span></th><td><span class="yen">¥10</span></td><td>Lay it over a growing crop before a storm.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip_seeds.png" alt="" /><span>Turnip seeds</span></a></th><td><span class="yen">¥20</span></td><td>Autumn, Winter, Spring</td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage_seeds.png" alt="" /><span>Cabbage seeds</span></a></th><td><span class="yen">¥40</span></td><td>Winter, Spring</td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi_seeds.png" alt="" /><span>Mugwort seeds</span></a></th><td><span class="yen">¥50</span></td><td>Spring, Summer</td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber_seeds.png" alt="" /><span>Cucumber seeds</span></a></th><td><span class="yen">¥60</span></td><td>Summer</td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso_seeds.png" alt="" /><span>Shiso seeds</span></a></th><td><span class="yen">¥60</span></td><td>Summer, Autumn</td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato_seeds.png" alt="" /><span>Sweet potato slips</span></a></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon_seeds.png" alt="" /><span>Daikon seeds</span></a></th><td><span class="yen">¥35</span></td><td>Autumn, Winter</td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach_seeds.png" alt="" /><span>Spinach seeds</span></a></th><td><span class="yen">¥25</span></td><td>Autumn, Winter</td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish_seeds.png" alt="" /><span>Radish seeds</span></a></th><td><span class="yen">¥10</span></td><td>Spring, Summer</td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna_seeds.png" alt="" /><span>Komatsuna seeds</span></a></th><td><span class="yen">¥12</span></td><td>Autumn, Winter</td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant_seeds.png" alt="" /><span>Eggplant seeds</span></a></th><td><span class="yen">¥70</span></td><td>Summer, Autumn</td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi_seeds.png" alt="" /><span>Negi seeds</span></a></th><td><span class="yen">¥60</span></td><td>Autumn, Winter</td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans_seeds.png" alt="" /><span>Soybean seeds</span></a></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat_seeds.png" alt="" /><span>Wheat seeds</span></a></th><td><span class="yen">¥30</span></td><td>Autumn, Winter, Spring</td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry_seeds.png" alt="" /><span>Strawberry seeds</span></a></th><td><span class="yen">¥80</span></td><td>Autumn, Winter, Spring</td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon_seeds.png" alt="" /><span>Watermelon seeds</span></a></th><td><span class="yen">¥50</span></td><td>Summer</td></tr>
+<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry_sapling.png" alt="" /><span>Cherry sapling</span></a></th><td><span class="yen">¥200</span></td><td>Fruit</td></tr>
+<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat_sapling.png" alt="" /><span>Loquat sapling</span></a></th><td><span class="yen">¥300</span></td><td>Fruit</td></tr>
+<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry_sapling.png" alt="" /><span>Mulberry sapling</span></a></th><td><span class="yen">¥150</span></td><td>Fruit</td></tr>
+<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon_sapling.png" alt="" /><span>Persimmon sapling</span></a></th><td><span class="yen">¥400</span></td><td>Fruit</td></tr>
+<tr><th scope="row"><a class="thing" href="item_straw.html"><img src="pictures/straw.png" alt="" /><span>Straw</span></a></th><td><span class="yen">¥10</span></td><td>Lay it over a growing crop before a storm.</td></tr>
 </tbody></table></div>
 </section>
 </main>
