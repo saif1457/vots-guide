@@ -6,7 +6,7 @@
 <title>作物 · あそびかたガイド</title>
 <link rel="icon" href="../pictures/turnip.png" />
 <link rel="stylesheet" href="../style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -15,11 +15,12 @@
 <p class="languages"><a lang="en" hreflang="en" href="../crops.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
 <nav><a href="index.html">はじめに</a>
+<a href="map.html">地図</a>
+<a href="seasons.html">季節</a>
 <a href="how.html">やりかた</a>
 <a href="crops.html" aria-current="page">作物</a>
 <a href="items.html">物とねだん</a>
 <a href="bay.html">海</a>
-<a href="weather.html">天気</a>
 <a href="shop.html">店</a>
 <a href="people.html">村の人</a>
 <a href="quests.html">たのみ</a></nav>
@@ -34,25 +35,25 @@
 <p>コムギとイチゴは秋にうえます。冬は雪の下でねむります。イチゴは春に、コムギは春の終わりにとれます。</p>
 </section>
 <section id="crops"><h2>作物</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">季節</th><th scope="col">日数</th><th scope="col">種</th><th scope="col">売る</th><th scope="col">焼く</th><th scope="col">干す</th><th scope="col">つけ物</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td>秋、冬、春</td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td><td><span class="yen">¥50</span></td><td>-</td><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td>冬、春</td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td><td><span class="yen">¥125</span></td><td>-</td><td><span class="yen">¥150</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td>春、夏</td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td>春、夏</td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber.png" alt="" /><span>キュウリ</span></a></th><td>夏</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td><td><span class="yen">¥95</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td>夏、秋</td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon.png" alt="" /><span>スイカ</span></a></th><td>夏</td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td><td>-</td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td>夏、秋</td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td><td><span class="yen">¥155</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td>夏、秋</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td><td><span class="yen">¥70</span></td><td><span class="yen">¥95</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td>夏、秋</td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥200</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td>秋、冬</td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td><td><span class="yen">¥105</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥125</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td>秋、冬</td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td><td><span class="yen">¥65</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td>秋、冬</td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td>秋、冬</td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥40</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td>秋、冬、春</td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td>秋、冬、春</td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-sort="2">秋、冬、春</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td><td><span class="yen">¥50</span></td><td>-</td><td><span class="yen">¥60</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td><span data-sort="3">冬、春</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td><td><span class="yen">¥125</span></td><td>-</td><td><span class="yen">¥150</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td><span data-sort="0">春、夏</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td><span data-sort="0">春、夏</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber.png" alt="" /><span>キュウリ</span></a></th><td><span data-sort="1">夏</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td><td><span class="yen">¥95</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td><span data-sort="1">夏、秋</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon.png" alt="" /><span>スイカ</span></a></th><td><span data-sort="1">夏</span></td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td><span data-sort="1">夏、秋</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td><td><span class="yen">¥155</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td><span data-sort="1">夏、秋</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td><td><span class="yen">¥70</span></td><td><span class="yen">¥95</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td><span data-sort="1">夏、秋</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥200</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td><span data-sort="2">秋、冬</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td><td><span class="yen">¥105</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥125</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td><span data-sort="2">秋、冬</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td><td><span class="yen">¥65</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td><span data-sort="2">秋、冬</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td><span data-sort="2">秋、冬</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥40</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td><span data-sort="2">秋、冬、春</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td><span data-sort="2">秋、冬、春</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
 </tbody></table></div>
 <p>つけ物は、ゲームの先でできるようになります。同じ作物5つと塩1つで、3日後に5つできます。</p>
 </section>
@@ -61,13 +62,13 @@
 <p>くだものの木どうしのあいだは2マス、ほかの木とは1マスあけます。近いと、あとの木は育ちません。冬も育ちません。育ちきれば、その年から実がなります。</p>
 <p>実がなる日には、毎朝1つ、4つまでなります。</p>
 <p>ほかの木はたねを落とし、切るとたねが1つのこります。たがやした土にうえます。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">実がなる日</th><th scope="col">なえ木</th><th scope="col">売る</th><th scope="col">果実酒</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry.png" alt="" /><span>サクランボ</span></a></th><td>夏 1 - 10</td><td><span class="yen">¥200</span></td><td><span class="yen">¥15</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="../pictures/loquat.png" alt="" /><span>ビワ</span></a></th><td>夏 9 - 19</td><td><span class="yen">¥300</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry.png" alt="" /><span>クワの実</span></a></th><td>夏 18 - 28</td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="../pictures/persimmon.png" alt="" /><span>カキ</span></a></th><td>秋 8 - 18</td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry.png" alt="" /><span>サクランボ</span></a></th><td><span data-sort="101">夏 1 - 10</span></td><td><span class="yen">¥200</span></td><td><span class="yen">¥15</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="../pictures/loquat.png" alt="" /><span>ビワ</span></a></th><td><span data-sort="109">夏 9 - 19</span></td><td><span class="yen">¥300</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry.png" alt="" /><span>クワの実</span></a></th><td><span data-sort="118">夏 18 - 28</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="../pictures/persimmon.png" alt="" /><span>カキ</span></a></th><td><span data-sort="208">秋 8 - 18</span></td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
 </tbody></table></div>
 <p>果実酒は、ゲームの先で作れます。同じくだもの10こで、7日後に2本できます。ねだんは1本ぶんです。</p>
 </section>

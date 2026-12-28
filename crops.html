@@ -6,7 +6,7 @@
 <title>Crops · Player guide</title>
 <link rel="icon" href="pictures/turnip.png" />
 <link rel="stylesheet" href="style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -14,12 +14,13 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/crops.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Getting started</a>
+<nav><a href="index.html">Start</a>
+<a href="map.html">Map</a>
+<a href="seasons.html">Seasons</a>
 <a href="how.html">How to</a>
 <a href="crops.html" aria-current="page">Crops</a>
 <a href="items.html">Items</a>
 <a href="bay.html">The bay</a>
-<a href="weather.html">Weather</a>
 <a href="shop.html">The shop</a>
 <a href="people.html">People</a>
 <a href="quests.html">Quests</a></nav>
@@ -34,25 +35,25 @@
 <p>Wheat and strawberries are sown in autumn, and sleep under the snow. Strawberries fruit all spring; wheat is cut at the end of it.</p>
 </section>
 <section id="crops"><h2>Crops</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Season</th><th scope="col">Days</th><th scope="col">Seeds</th><th scope="col">Sells</th><th scope="col">Grilled</th><th scope="col">Dried</th><th scope="col">Pickled</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td>Autumn, Winter, Spring</td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td><td><span class="yen">¥50</span></td><td>-</td><td><span class="yen">¥60</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td>Winter, Spring</td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td><td><span class="yen">¥125</span></td><td>-</td><td><span class="yen">¥150</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td>Spring, Summer</td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td>Spring, Summer</td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber.png" alt="" /><span>Cucumber</span></a></th><td>Summer</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td><td><span class="yen">¥95</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td>Summer, Autumn</td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon.png" alt="" /><span>Watermelon</span></a></th><td>Summer</td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td><td>-</td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td>Summer, Autumn</td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td><td><span class="yen">¥155</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td>Summer, Autumn</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td><td><span class="yen">¥70</span></td><td><span class="yen">¥95</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td>Summer, Autumn</td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥200</span></td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td>Autumn, Winter</td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td><td><span class="yen">¥105</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥125</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td>Autumn, Winter</td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td><td><span class="yen">¥65</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td>Autumn, Winter</td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td>Autumn, Winter</td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥40</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td>Autumn, Winter, Spring</td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td>Autumn, Winter, Spring</td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-sort="2">Autumn, Winter, Spring</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td><td><span class="yen">¥50</span></td><td>-</td><td><span class="yen">¥60</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td><span data-sort="3">Winter, Spring</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td><td><span class="yen">¥125</span></td><td>-</td><td><span class="yen">¥150</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td><span data-sort="0">Spring, Summer</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td><span data-sort="0">Spring, Summer</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber.png" alt="" /><span>Cucumber</span></a></th><td><span data-sort="1">Summer</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td><td><span class="yen">¥75</span></td><td>-</td><td><span class="yen">¥95</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td><span data-sort="1">Summer, Autumn</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon.png" alt="" /><span>Watermelon</span></a></th><td><span data-sort="1">Summer</span></td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td><span data-sort="1">Summer, Autumn</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td><td><span class="yen">¥155</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td><span data-sort="1">Summer, Autumn</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td><td><span class="yen">¥70</span></td><td><span class="yen">¥95</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td><span data-sort="1">Summer, Autumn</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥200</span></td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td><span data-sort="2">Autumn, Winter</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td><td><span class="yen">¥105</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥125</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td><span data-sort="2">Autumn, Winter</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td><td><span class="yen">¥65</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td><span data-sort="2">Autumn, Winter</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td><td><span class="yen">¥30</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td><span data-sort="2">Autumn, Winter</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥40</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="2">Autumn, Winter, Spring</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="2">Autumn, Winter, Spring</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
 </tbody></table></div>
 <p>Pickling comes later in the game. 5 of one crop and 1 sea salt make 5 pickles in 3 days.</p>
 </section>
@@ -61,13 +62,13 @@
 <p>Leave 2 empty tiles between fruit trees, and 1 to any other tree, or the later one will not grow. A tree rests in winter, and fruits as soon as it is grown, if its ripe days are on.</p>
 <p>In its ripe days a tree ripens one fruit each morning, and holds up to 4.</p>
 <p>Other trees drop seeds, and a felled one leaves one. Hoe the ground to plant it.</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Ripe</th><th scope="col">Sapling</th><th scope="col">Sells</th><th scope="col">Wine</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry.png" alt="" /><span>Cherry</span></a></th><td>Summer 1 - 10</td><td><span class="yen">¥200</span></td><td><span class="yen">¥15</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat.png" alt="" /><span>Loquat</span></a></th><td>Summer 9 - 19</td><td><span class="yen">¥300</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry.png" alt="" /><span>Mulberry</span></a></th><td>Summer 18 - 28</td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon.png" alt="" /><span>Persimmon</span></a></th><td>Autumn 8 - 18</td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry.png" alt="" /><span>Cherry</span></a></th><td><span data-sort="101">Summer 1 - 10</span></td><td><span class="yen">¥200</span></td><td><span class="yen">¥15</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat.png" alt="" /><span>Loquat</span></a></th><td><span data-sort="109">Summer 9 - 19</span></td><td><span class="yen">¥300</span></td><td><span class="yen">¥20</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry.png" alt="" /><span>Mulberry</span></a></th><td><span data-sort="118">Summer 18 - 28</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon.png" alt="" /><span>Persimmon</span></a></th><td><span data-sort="208">Autumn 8 - 18</span></td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
 </tbody></table></div>
 <p>Wine comes later in the game. 10 of one fruit make 2 bottles in 7 days. The price is for one bottle.</p>
 </section>

@@ -6,7 +6,7 @@
 <title>店 · あそびかたガイド</title>
 <link rel="icon" href="../pictures/turnip.png" />
 <link rel="stylesheet" href="../style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -15,11 +15,12 @@
 <p class="languages"><a lang="en" hreflang="en" href="../shop.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
 <nav><a href="index.html">はじめに</a>
+<a href="map.html">地図</a>
+<a href="seasons.html">季節</a>
 <a href="how.html">やりかた</a>
 <a href="crops.html">作物</a>
 <a href="items.html">物とねだん</a>
 <a href="bay.html">海</a>
-<a href="weather.html">天気</a>
 <a href="shop.html" aria-current="page">店</a>
 <a href="people.html">村の人</a>
 <a href="quests.html">たのみ</a></nav>
@@ -33,9 +34,10 @@
 <a href="#seed_stall">無人販売所</a></p>
 <section id="watanabe_sans_shop"><h2>渡辺さんの店</h2>
 <p>畑の西にあります。7:00から16:00まで。嵐と台風の日は休みです。</p>
+<p><a href="map.html#shop">地図で見る</a></p>
 </section>
 <section id="machines"><h2>作る道具</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">ねだん</th><th scope="col">使いかた</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_grill.html"><img src="../pictures/grill.png" alt="" /><span>焼肉グリル</span></a></th><td><span class="yen">¥300</span></td><td>家のそばに置いてくれる。作物や海の物を焼ける。</td></tr>
@@ -50,7 +52,7 @@
 </tbody></table></div>
 </section>
 <section id="for_the_field"><h2>畑の物</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">ねだん</th><th scope="col">使いかた</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_pipe.html"><img src="../pictures/pipe.png" alt="" /><span>竹のとい</span></a></th><td><span class="yen">¥20</span></td><td>池や小川の水をスプリンクラーまで送る。水がとどくと、広く水をやれる。</td></tr>
@@ -63,7 +65,7 @@
 </tbody></table></div>
 </section>
 <section id="tools"><h2>道具</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">ねだん</th><th scope="col">使いかた</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_axe.html"><img src="../pictures/axe.png" alt="" /><span>銅のおの</span></a></th><td><span class="yen">¥500</span></td><td>木を切って、木材にする。</td></tr>
@@ -86,25 +88,26 @@
 </section>
 <section id="seed_stall"><h2>無人販売所</h2>
 <p>店の人はいません。いつでも買えます。種は、その季節の物だけ。なえ木とわらは一年中あります。</p>
-<div class="wide"><table>
+<p><a href="map.html#stall">地図で見る</a></p>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">ねだん</th><th scope="col">使いかた</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip_seeds.png" alt="" /><span>カブの種</span></a></th><td><span class="yen">¥20</span></td><td>秋、冬、春</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage_seeds.png" alt="" /><span>キャベツの種</span></a></th><td><span class="yen">¥40</span></td><td>冬、春</td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi_seeds.png" alt="" /><span>ヨモギの種</span></a></th><td><span class="yen">¥50</span></td><td>春、夏</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber_seeds.png" alt="" /><span>キュウリの種</span></a></th><td><span class="yen">¥60</span></td><td>夏</td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso_seeds.png" alt="" /><span>シソの種</span></a></th><td><span class="yen">¥60</span></td><td>夏、秋</td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato_seeds.png" alt="" /><span>サツマイモの種</span></a></th><td><span class="yen">¥40</span></td><td>夏、秋</td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon_seeds.png" alt="" /><span>大根の種</span></a></th><td><span class="yen">¥35</span></td><td>秋、冬</td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach_seeds.png" alt="" /><span>ほうれん草の種</span></a></th><td><span class="yen">¥25</span></td><td>秋、冬</td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish_seeds.png" alt="" /><span>ラディッシュの種</span></a></th><td><span class="yen">¥10</span></td><td>春、夏</td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna_seeds.png" alt="" /><span>コマツナの種</span></a></th><td><span class="yen">¥12</span></td><td>秋、冬</td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant_seeds.png" alt="" /><span>ナスの種</span></a></th><td><span class="yen">¥70</span></td><td>夏、秋</td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi_seeds.png" alt="" /><span>ネギの種</span></a></th><td><span class="yen">¥60</span></td><td>秋、冬</td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans_seeds.png" alt="" /><span>ダイズの種</span></a></th><td><span class="yen">¥40</span></td><td>夏、秋</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat_seeds.png" alt="" /><span>コムギの種</span></a></th><td><span class="yen">¥30</span></td><td>秋、冬、春</td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry_seeds.png" alt="" /><span>イチゴの種</span></a></th><td><span class="yen">¥80</span></td><td>秋、冬、春</td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon_seeds.png" alt="" /><span>スイカの種</span></a></th><td><span class="yen">¥50</span></td><td>夏</td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip_seeds.png" alt="" /><span>カブの種</span></a></th><td><span class="yen">¥20</span></td><td><span data-sort="2">秋、冬、春</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage_seeds.png" alt="" /><span>キャベツの種</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="3">冬、春</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi_seeds.png" alt="" /><span>ヨモギの種</span></a></th><td><span class="yen">¥50</span></td><td><span data-sort="0">春、夏</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber_seeds.png" alt="" /><span>キュウリの種</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="1">夏</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso_seeds.png" alt="" /><span>シソの種</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="1">夏、秋</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato_seeds.png" alt="" /><span>サツマイモの種</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="1">夏、秋</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon_seeds.png" alt="" /><span>大根の種</span></a></th><td><span class="yen">¥35</span></td><td><span data-sort="2">秋、冬</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach_seeds.png" alt="" /><span>ほうれん草の種</span></a></th><td><span class="yen">¥25</span></td><td><span data-sort="2">秋、冬</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish_seeds.png" alt="" /><span>ラディッシュの種</span></a></th><td><span class="yen">¥10</span></td><td><span data-sort="0">春、夏</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna_seeds.png" alt="" /><span>コマツナの種</span></a></th><td><span class="yen">¥12</span></td><td><span data-sort="2">秋、冬</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant_seeds.png" alt="" /><span>ナスの種</span></a></th><td><span class="yen">¥70</span></td><td><span data-sort="1">夏、秋</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi_seeds.png" alt="" /><span>ネギの種</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="2">秋、冬</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans_seeds.png" alt="" /><span>ダイズの種</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="1">夏、秋</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat_seeds.png" alt="" /><span>コムギの種</span></a></th><td><span class="yen">¥30</span></td><td><span data-sort="2">秋、冬、春</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry_seeds.png" alt="" /><span>イチゴの種</span></a></th><td><span class="yen">¥80</span></td><td><span data-sort="2">秋、冬、春</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon_seeds.png" alt="" /><span>スイカの種</span></a></th><td><span class="yen">¥50</span></td><td><span data-sort="1">夏</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry_sapling.png" alt="" /><span>サクランボのなえ木</span></a></th><td><span class="yen">¥200</span></td><td>くだもの</td></tr>
 <tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="../pictures/loquat_sapling.png" alt="" /><span>ビワのなえ木</span></a></th><td><span class="yen">¥300</span></td><td>くだもの</td></tr>
 <tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry_sapling.png" alt="" /><span>クワの実のなえ木</span></a></th><td><span class="yen">¥150</span></td><td>くだもの</td></tr>

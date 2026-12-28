@@ -53,6 +53,24 @@ ol { margin: 0; padding-left: 48px; }
 .wide { overflow-x: auto; }
 .wide + p { margin-top: 12px; }
 section > p:last-child { margin-bottom: 0; }
+.map { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+.map > div:last-child { flex: 1 1 260px; }
+.map ul { margin: 0; padding: 0; list-style: none; }
+.map li { display: flex; gap: 12px; }
+.map b { flex: none; width: 40px; font-weight: 400; text-align: right; color: #8a5a2c; }
+.ground { position: relative; flex: 0 1 auto; align-self: flex-start; }
+.ground img { display: block; max-width: 100%; height: auto; }
+.pin { position: absolute; min-width: 28px; padding: 0 4px; transform: translate(-50%, -50%); border: 2px solid #4a2f14; background: #fdf6e3; font-size: 16px; line-height: 24px; text-align: center; text-decoration: none; }
+.pin:hover, .pin:target, .map:has(li.n1:hover) .pin.n1, .map:has(li.n2:hover) .pin.n2, .map:has(li.n3:hover) .pin.n3, .map:has(li.n4:hover) .pin.n4, .map:has(li.n5:hover) .pin.n5, .map:has(li.n6:hover) .pin.n6, .map:has(li.n7:hover) .pin.n7, .map:has(li.n8:hover) .pin.n8, .map:has(li.n9:hover) .pin.n9, .map:has(li.n10:hover) .pin.n10, .map:has(li.n11:hover) .pin.n11 { z-index: 1; background: #ffdd55; outline: 4px solid #4a2f14; }
+.skies { display: flex; flex-wrap: wrap; gap: 4px 32px; }
+.skies > span { white-space: nowrap; }
+.wide + .wide { margin-top: 24px; }
+th button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+th button:hover { color: #4a2f14; }
+th button:focus-visible { outline: 4px solid #8a5a2c; }
+th button::after { content: "\25BC"; position: absolute; margin: 12px 0 0 1px; font: 16px/16px Unifont; visibility: hidden; }
+th[aria-sort] button::after { visibility: visible; }
+th[aria-sort="ascending"] button::after { content: "\25B2"; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 6px 16px 6px 0; text-align: left; vertical-align: top; font-weight: 400; }
 thead th { color: #8a5a2c; }
@@ -88,6 +106,7 @@ kbd { padding: 0 8px; border: 2px solid #8a7f68; background: #fdf6e3; font: inhe
   h2, h3 { font-size: 16px; line-height: 24px; } h1 { font-size: 32px; line-height: 40px; }
   main { padding: 0; } section { padding: 4px; } th, td { padding-right: 10px; } .thing { gap: 6px; }
   .thing img, .tile img { width: 16px; height: 16px; } .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .tile { gap: 6px; padding: 4px; }
-  search { order: 1; flex-basis: 100%; margin-bottom: 8px; } .big img { width: 64px; height: 64px; } main a, a.thing span { text-underline-offset: 4px; }
+  search { order: 1; flex-basis: 100%; margin-bottom: 8px; } .big img { width: 64px; height: 64px; } th button::after { margin-top: 4px; }
+  .pin { min-width: 14px; padding: 0 1px; border-width: 1px; line-height: 16px; } main a, a.thing span { text-underline-offset: 4px; }
   .sky { width: 20px; height: 20px; background-position-x: calc(var(--at) * -20px); }
 }

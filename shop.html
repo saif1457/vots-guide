@@ -6,7 +6,7 @@
 <title>The shop · Player guide</title>
 <link rel="icon" href="pictures/turnip.png" />
 <link rel="stylesheet" href="style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -14,12 +14,13 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/shop.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Getting started</a>
+<nav><a href="index.html">Start</a>
+<a href="map.html">Map</a>
+<a href="seasons.html">Seasons</a>
 <a href="how.html">How to</a>
 <a href="crops.html">Crops</a>
 <a href="items.html">Items</a>
 <a href="bay.html">The bay</a>
-<a href="weather.html">Weather</a>
 <a href="shop.html" aria-current="page">The shop</a>
 <a href="people.html">People</a>
 <a href="quests.html">Quests</a></nav>
@@ -33,9 +34,10 @@
 <a href="#seed_stall">Seed stall</a></p>
 <section id="watanabe_sans_shop"><h2>Watanabe-san's shop</h2>
 <p>At the west end of the farm. Open from 7:00 to 16:00, and shut in a storm or typhoon.</p>
+<p><a href="map.html#shop">See it on the map</a></p>
 </section>
 <section id="machines"><h2>Machines</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_grill.html"><img src="pictures/grill.png" alt="" /><span>Yakiniku grill</span></a></th><td><span class="yen">¥300</span></td><td>He sets it up beside your house. Grill any crop or seafood there.</td></tr>
@@ -50,7 +52,7 @@
 </tbody></table></div>
 </section>
 <section id="for_the_field"><h2>For the field</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_pipe.html"><img src="pictures/pipe.png" alt="" /><span>Bamboo pipe</span></a></th><td><span class="yen">¥20</span></td><td>Carries pond or stream water to a sprinkler, so it waters its full ring.</td></tr>
@@ -63,7 +65,7 @@
 </tbody></table></div>
 </section>
 <section id="tools"><h2>Tools</h2>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_axe.html"><img src="pictures/axe.png" alt="" /><span>Bronze axe</span></a></th><td><span class="yen">¥500</span></td><td>Fells a tree for wood, and clears old stumps.</td></tr>
@@ -86,25 +88,26 @@
 </section>
 <section id="seed_stall"><h2>Seed stall</h2>
 <p>Nobody minds the stall, so it never shuts. It has seeds for the season you are in, and saplings and straw all year.</p>
-<div class="wide"><table>
+<p><a href="map.html#stall">See it on the map</a></p>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Price</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip_seeds.png" alt="" /><span>Turnip seeds</span></a></th><td><span class="yen">¥20</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage_seeds.png" alt="" /><span>Cabbage seeds</span></a></th><td><span class="yen">¥40</span></td><td>Winter, Spring</td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi_seeds.png" alt="" /><span>Mugwort seeds</span></a></th><td><span class="yen">¥50</span></td><td>Spring, Summer</td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber_seeds.png" alt="" /><span>Cucumber seeds</span></a></th><td><span class="yen">¥60</span></td><td>Summer</td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso_seeds.png" alt="" /><span>Shiso seeds</span></a></th><td><span class="yen">¥60</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato_seeds.png" alt="" /><span>Sweet potato slips</span></a></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon_seeds.png" alt="" /><span>Daikon seeds</span></a></th><td><span class="yen">¥35</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach_seeds.png" alt="" /><span>Spinach seeds</span></a></th><td><span class="yen">¥25</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish_seeds.png" alt="" /><span>Radish seeds</span></a></th><td><span class="yen">¥10</span></td><td>Spring, Summer</td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna_seeds.png" alt="" /><span>Komatsuna seeds</span></a></th><td><span class="yen">¥12</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant_seeds.png" alt="" /><span>Eggplant seeds</span></a></th><td><span class="yen">¥70</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi_seeds.png" alt="" /><span>Negi seeds</span></a></th><td><span class="yen">¥60</span></td><td>Autumn, Winter</td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans_seeds.png" alt="" /><span>Soybean seeds</span></a></th><td><span class="yen">¥40</span></td><td>Summer, Autumn</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat_seeds.png" alt="" /><span>Wheat seeds</span></a></th><td><span class="yen">¥30</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry_seeds.png" alt="" /><span>Strawberry seeds</span></a></th><td><span class="yen">¥80</span></td><td>Autumn, Winter, Spring</td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon_seeds.png" alt="" /><span>Watermelon seeds</span></a></th><td><span class="yen">¥50</span></td><td>Summer</td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip_seeds.png" alt="" /><span>Turnip seeds</span></a></th><td><span class="yen">¥20</span></td><td><span data-sort="2">Autumn, Winter, Spring</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage_seeds.png" alt="" /><span>Cabbage seeds</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="3">Winter, Spring</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi_seeds.png" alt="" /><span>Mugwort seeds</span></a></th><td><span class="yen">¥50</span></td><td><span data-sort="0">Spring, Summer</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber_seeds.png" alt="" /><span>Cucumber seeds</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="1">Summer</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso_seeds.png" alt="" /><span>Shiso seeds</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="1">Summer, Autumn</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato_seeds.png" alt="" /><span>Sweet potato slips</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="1">Summer, Autumn</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon_seeds.png" alt="" /><span>Daikon seeds</span></a></th><td><span class="yen">¥35</span></td><td><span data-sort="2">Autumn, Winter</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach_seeds.png" alt="" /><span>Spinach seeds</span></a></th><td><span class="yen">¥25</span></td><td><span data-sort="2">Autumn, Winter</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish_seeds.png" alt="" /><span>Radish seeds</span></a></th><td><span class="yen">¥10</span></td><td><span data-sort="0">Spring, Summer</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna_seeds.png" alt="" /><span>Komatsuna seeds</span></a></th><td><span class="yen">¥12</span></td><td><span data-sort="2">Autumn, Winter</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant_seeds.png" alt="" /><span>Eggplant seeds</span></a></th><td><span class="yen">¥70</span></td><td><span data-sort="1">Summer, Autumn</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi_seeds.png" alt="" /><span>Negi seeds</span></a></th><td><span class="yen">¥60</span></td><td><span data-sort="2">Autumn, Winter</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans_seeds.png" alt="" /><span>Soybean seeds</span></a></th><td><span class="yen">¥40</span></td><td><span data-sort="1">Summer, Autumn</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat_seeds.png" alt="" /><span>Wheat seeds</span></a></th><td><span class="yen">¥30</span></td><td><span data-sort="2">Autumn, Winter, Spring</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry_seeds.png" alt="" /><span>Strawberry seeds</span></a></th><td><span class="yen">¥80</span></td><td><span data-sort="2">Autumn, Winter, Spring</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon_seeds.png" alt="" /><span>Watermelon seeds</span></a></th><td><span class="yen">¥50</span></td><td><span data-sort="1">Summer</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry_sapling.png" alt="" /><span>Cherry sapling</span></a></th><td><span class="yen">¥200</span></td><td>Fruit</td></tr>
 <tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat_sapling.png" alt="" /><span>Loquat sapling</span></a></th><td><span class="yen">¥300</span></td><td>Fruit</td></tr>
 <tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry_sapling.png" alt="" /><span>Mulberry sapling</span></a></th><td><span class="yen">¥150</span></td><td>Fruit</td></tr>

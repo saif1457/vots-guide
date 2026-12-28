@@ -6,7 +6,7 @@
 <title>The bay · Player guide</title>
 <link rel="icon" href="pictures/turnip.png" />
 <link rel="stylesheet" href="style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -14,12 +14,13 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/bay.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Getting started</a>
+<nav><a href="index.html">Start</a>
+<a href="map.html">Map</a>
+<a href="seasons.html">Seasons</a>
 <a href="how.html">How to</a>
 <a href="crops.html">Crops</a>
 <a href="items.html">Items</a>
 <a href="bay.html" aria-current="page">The bay</a>
-<a href="weather.html">Weather</a>
 <a href="shop.html">The shop</a>
 <a href="people.html">People</a>
 <a href="quests.html">Quests</a></nav>
@@ -37,18 +38,18 @@
 </section>
 <section id="what_lives_there"><h2>What lives there</h2>
 <p>Black sea bream and octopus come only to a shore with a health of 70 or more.</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Where</th><th scope="col">What it does</th><th scope="col">Sells</th><th scope="col">Grilled</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/eelgrass_shoot.png" alt="" />Eelgrass</span></th><td>Shallows<br />Tide flats</td><td>Plant: feeds the grazers</td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span></a></th><td>Rocky shore<br />Shallows</td><td>Plant: feeds the grazers</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span></a></th><td>Rocky shore<br />Shallows</td><td>Grazer: eats seaweed</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span></a></th><td>Rocky shore</td><td>Grazer: eats seaweed</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span></a></th><td>Tide flats<br />Shallows</td><td>Filter: cleans the water</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span></a></th><td>Rocky shore</td><td>Filter: cleans the water</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span></a></th><td>Shallows</td><td>Predator: eats grazers</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span></a></th><td>Shallows</td><td>Grazer: eats seaweed</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span></a></th><td>Shallows<br />Tide flats</td><td>Predator: eats grazers</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
+<tr><th scope="row"><span class="thing"><img src="pictures/eelgrass_shoot.png" alt="" />Eelgrass</span></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Plant: feeds the grazers</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Plant: feeds the grazers</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span></a></th><td><a href="map.html#tide_flats">Tide flats</a><br /><a href="map.html#shallows">Shallows</a></td><td>Filter: cleans the water</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Filter: cleans the water</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Predator: eats grazers</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span></a></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Predator: eats grazers</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="the_bays_health"><h2>The bay's health</h2>
@@ -64,7 +65,7 @@
 </section>
 <section id="litter"><h2>Litter</h2>
 <p>5 of a kind in a recycling bin (350 yen) become something useful by the next morning.</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Recycles into</th><th scope="col">Sells</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_plastic_bottle.html"><img src="pictures/plastic_bottle.png" alt="" /><span>Plastic bottle</span></a></th><td><a class="thing" href="item_sprinkler.html"><img src="pictures/sprinkler.png" alt="" /><span>Sprinkler</span></a></td><td><span class="yen">¥2</span></td></tr>

@@ -6,7 +6,7 @@
 <title>やりかた · あそびかたガイド</title>
 <link rel="icon" href="../pictures/turnip.png" />
 <link rel="stylesheet" href="../style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -15,11 +15,12 @@
 <p class="languages"><a lang="en" hreflang="en" href="../how.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
 <nav><a href="index.html">はじめに</a>
+<a href="map.html">地図</a>
+<a href="seasons.html">季節</a>
 <a href="how.html" aria-current="page">やりかた</a>
 <a href="crops.html">作物</a>
 <a href="items.html">物とねだん</a>
 <a href="bay.html">海</a>
-<a href="weather.html">天気</a>
 <a href="shop.html">店</a>
 <a href="people.html">村の人</a>
 <a href="quests.html">たのみ</a></nav>
@@ -45,7 +46,8 @@
 <section id="drying"><h2>干す</h2>
 <p>干せる物を手に持って、干し台でEをおします。1つの台に1つ。次の晴れた朝に、できあがります。</p>
 <p>コンブ、ワカメ、ヨモギ、シソは、浜のコンブ干しにも干せます。</p>
-<div class="wide"><table>
+<p><a href="map.html#racks">地図で見る</a></p>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">いる物</th><th scope="col">できる物</th><th scope="col">売る</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td><a class="thing" href="item_yomogi.html"><img src="../pictures/dried_yomogi.png" alt="" /><span>ヨモギのお茶の葉</span></a></td><td><span class="yen">¥75</span></td></tr>
@@ -70,7 +72,7 @@
 </section>
 <section id="pickling"><h2>つけ物を作る</h2>
 <p>つけ物は、ゲームの先でできるようになります。同じ作物5つと塩1つで、3日後に5つできます。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">いる物</th><th scope="col">できる物</th><th scope="col">売る</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a> ×5<br /><a class="thing" href="item_sea_salt.html"><img src="../pictures/sea_salt.png" alt="" /><span>海の塩</span></a> ×1</th><td><a class="thing" href="item_daikon.html"><img src="../pictures/pickled_daikon.png" alt="" /><span>大根のつけ物</span></a> ×5</td><td><span class="yen">¥125</span></td></tr>
@@ -81,7 +83,7 @@
 </section>
 <section id="making_wine"><h2>果実酒を作る</h2>
 <p>果実酒は、ゲームの先で作れます。同じくだもの10こで、7日後に2本できます。ねだんは1本ぶんです。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">いる物</th><th scope="col">できる物</th><th scope="col">売る</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry.png" alt="" /><span>サクランボ</span></a> ×10</th><td><a class="thing" href="item_cherry.html"><img src="../pictures/cherry_wine.png" alt="" /><span>サクランボ酒</span></a> ×2</td><td><span class="yen">¥1,500</span></td></tr>
@@ -96,7 +98,7 @@
 </section>
 <section id="making_things"><h2>物を作る</h2>
 <p>かばんを開いて、「作る」のページで、作る物をクリックします。いる物は、かばんに入れておきます。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">いる物</th><th scope="col">売る</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_chest.html"><img src="../pictures/chest.png" alt="" /><span>木の箱</span></a></th><td><a class="thing" href="item_wood.html"><img src="../pictures/wood.png" alt="" /><span>木材</span></a> ×12</td><td><span class="yen">¥15</span></td></tr>
@@ -129,6 +131,7 @@
 <section id="selling"><h2>売る</h2>
 <p>出荷箱でEをおすと、かばんの中の売れる物が出ます。</p>
 <p>えらんで、もう一度クリックすると、ぜんぶ売れます。1つだけ売る事もできます。お金はすぐ入ります。道具は売れません。</p>
+<p><a href="map.html#box">地図で見る</a></p>
 </section>
 <section id="giving_gifts"><h2>おくり物をする</h2>
 <p>わたす物を手に持って、その人の前でEをおします。一人に一日1つ。道具はわたせません。</p>

@@ -6,7 +6,7 @@
 <title>海 · あそびかたガイド</title>
 <link rel="icon" href="../pictures/turnip.png" />
 <link rel="stylesheet" href="../style.css" />
-<script src="search.js" defer></script>
+<script src="guide.js" defer></script>
 </head>
 <body>
 <header>
@@ -15,11 +15,12 @@
 <p class="languages"><a lang="en" hreflang="en" href="../bay.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
 <nav><a href="index.html">はじめに</a>
+<a href="map.html">地図</a>
+<a href="seasons.html">季節</a>
 <a href="how.html">やりかた</a>
 <a href="crops.html">作物</a>
 <a href="items.html">物とねだん</a>
 <a href="bay.html" aria-current="page">海</a>
-<a href="weather.html">天気</a>
 <a href="shop.html">店</a>
 <a href="people.html">村の人</a>
 <a href="quests.html">たのみ</a></nav>
@@ -37,18 +38,18 @@
 </section>
 <section id="what_lives_there"><h2>生き物</h2>
 <p>クロダイとタコは、元気が70より上の海にだけ来ます。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">場所</th><th scope="col">できる事</th><th scope="col">売る</th><th scope="col">焼く</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="../pictures/eelgrass_shoot.png" alt="" />アマモ</span></th><td>浅瀬<br />干潟</td><td>ほかの生き物が食べる</td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span></a></th><td>磯<br />浅瀬</td><td>ほかの生き物が食べる</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="../pictures/sea_urchin.png" alt="" /><span>ウニ</span></a></th><td>磯<br />浅瀬</td><td>海草を食べる</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="../pictures/sazae.png" alt="" /><span>サザエ</span></a></th><td>磯</td><td>海草を食べる</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="../pictures/asari.png" alt="" /><span>アサリ</span></a></th><td>干潟<br />浅瀬</td><td>水をきれいにする</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="../pictures/oyster.png" alt="" /><span>カキ</span></a></th><td>磯</td><td>水をきれいにする</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="../pictures/kurodai.png" alt="" /><span>クロダイ</span></a></th><td>浅瀬</td><td>ほかの生き物を食べる</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="../pictures/aigo.png" alt="" /><span>アイゴ</span></a></th><td>浅瀬</td><td>海草を食べる</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span></a></th><td>浅瀬<br />干潟</td><td>ほかの生き物を食べる</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
+<tr><th scope="row"><span class="thing"><img src="../pictures/eelgrass_shoot.png" alt="" />アマモ</span></th><td><a href="map.html#shallows">浅瀬</a><br /><a href="map.html#tide_flats">干潟</a></td><td>ほかの生き物が食べる</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span></a></th><td><a href="map.html#rocky_shore">磯</a><br /><a href="map.html#shallows">浅瀬</a></td><td>ほかの生き物が食べる</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="../pictures/sea_urchin.png" alt="" /><span>ウニ</span></a></th><td><a href="map.html#rocky_shore">磯</a><br /><a href="map.html#shallows">浅瀬</a></td><td>海草を食べる</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="../pictures/sazae.png" alt="" /><span>サザエ</span></a></th><td><a href="map.html#rocky_shore">磯</a></td><td>海草を食べる</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="../pictures/asari.png" alt="" /><span>アサリ</span></a></th><td><a href="map.html#tide_flats">干潟</a><br /><a href="map.html#shallows">浅瀬</a></td><td>水をきれいにする</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="../pictures/oyster.png" alt="" /><span>カキ</span></a></th><td><a href="map.html#rocky_shore">磯</a></td><td>水をきれいにする</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="../pictures/kurodai.png" alt="" /><span>クロダイ</span></a></th><td><a href="map.html#shallows">浅瀬</a></td><td>ほかの生き物を食べる</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="../pictures/aigo.png" alt="" /><span>アイゴ</span></a></th><td><a href="map.html#shallows">浅瀬</a></td><td>海草を食べる</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span></a></th><td><a href="map.html#shallows">浅瀬</a><br /><a href="map.html#tide_flats">干潟</a></td><td>ほかの生き物を食べる</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="the_bays_health"><h2>海の元気</h2>
@@ -64,7 +65,7 @@
 </section>
 <section id="litter"><h2>海のごみ</h2>
 <p>同じごみ5つをリサイクル箱（350円）に入れると、次の朝、使える物になります。</p>
-<div class="wide"><table>
+<div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">リサイクルすると</th><th scope="col">売る</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_plastic_bottle.html"><img src="../pictures/plastic_bottle.png" alt="" /><span>ペットボトル</span></a></th><td><a class="thing" href="item_sprinkler.html"><img src="../pictures/sprinkler.png" alt="" /><span>スプリンクラー</span></a></td><td><span class="yen">¥2</span></td></tr>
