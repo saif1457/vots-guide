@@ -2,9 +2,11 @@
 @font-face { font-family: "Valley Heavy"; src: url("fonts/valley-pixel-heavy.ttf"); }
 @font-face { font-family: "Valley Marks"; src: url("fonts/valley-marks.ttf"); }
 @font-face { font-family: "Valley Heavy Marks"; src: url("fonts/valley-heavy-marks.ttf"); }
+@font-face { font-family: DotGothic16; src: url("fonts/dotgothic16_grid.woff"); unicode-range: U+2026, U+3000-30FF, U+3400-9FFF, U+FF00-FFEF; }
+@font-face { font-family: "DotGothic16 Words"; src: url("fonts/dotgothic16_grid.woff"); unicode-range: U+3000-30FF, U+3400-9FFF, U+FF00-FFEF; }
 @font-face { font-family: Unifont; src: url("fonts/unifont_jp.woff"); }
-:root { --face: "Valley Pixel", "Valley Marks", Unifont, monospace; --heavy: "Valley Heavy", "Valley Heavy Marks", "Valley Pixel", "Valley Marks", Unifont, monospace; }
-:lang(ja) { --face: Unifont, monospace; --heavy: Unifont, monospace; line-break: strict; }
+:root { --face: "Valley Pixel", "Valley Marks", "DotGothic16 Words", Unifont, monospace; --heavy: "Valley Heavy", "Valley Heavy Marks", "Valley Pixel", "Valley Marks", "DotGothic16 Words", Unifont, monospace; }
+:lang(ja) { --face: DotGothic16, Unifont, monospace; --heavy: DotGothic16, Unifont, monospace; line-break: strict; }
 * { box-sizing: border-box; font-synthesis: none; -webkit-font-smoothing: none; }
 body { margin: 0 auto; max-width: 1160px; padding: 16px; background: #10141c; color: #4a2f14; font: 32px/40px var(--face); }
 img, .sky { image-rendering: pixelated; }
