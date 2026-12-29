@@ -14,25 +14,21 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/crops.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Start</a>
-<a href="map.html">Map</a>
-<a href="seasons.html">Seasons</a>
+<nav><div class="tabs"><a href="index.html">Start</a>
+<a href="map.html">Valley</a>
 <a href="how.html">How to</a>
-<a href="crops.html" aria-current="page">Crops</a>
-<a href="items.html">Items</a>
-<a href="bay.html">The bay</a>
-<a href="shop.html">The shop</a>
-<a href="people.html">People</a>
-<a href="quests.html">Quests</a></nav>
-<main>
+<a href="crops.html" aria-current="page">Things</a>
+<a href="people.html">Village</a></div>
+<ul class="pages"><li><a href="crops.html" aria-current="page">Crops</a></li><li><a href="items.html">Items</a></li><li><a href="shop.html">The shop</a></li></ul></nav>
+<main data-page="crops">
 <h1>Crops</h1>
 <section id="how_to_grow"><h2>How to grow</h2>
-<p>A crop grows by a day on each night after it was watered. Rain waters everything for you.</p>
-<p>The stall sells only seeds for the season you are in. A seed that cannot ripen before its season ends cannot be planted.</p>
-<p>Seaweed fertilizer gives a crop one more day of growth, once.</p>
-<p>A crop with a cold frame over it lives 3 days into the next season, but a plant that has already given does not. One frame, one crop.</p>
-<p>Some plants keep giving: after a picking they stand and fruit again until their seasons end. The hoe digs one up.</p>
-<p>Wheat and strawberries are sown in autumn, and sleep under the snow. Strawberries fruit all spring; wheat is cut at the end of it.</p>
+<p>Water your crops every day. When it rains, you do not need to.</p>
+<p>The seed stall sells only seeds for the current season. You cannot plant a seed that needs more days than the season has left.</p>
+<p>When a season ends, crops that do not grow in the next season die. Put a <a href="item_reed_screen.html">cold frame</a> over a crop to keep it alive for 3 more days. One frame covers one crop. It does not work on a plant you have already picked from.</p>
+<p>Some plants give more than one crop. After you pick them, they grow again. To remove a plant, use the pickaxe.</p>
+<p><a href="item_fertilizer.html">Seaweed fertilizer</a> makes a crop ready one day sooner. You can use it once on each crop.</p>
+<p>Plant <a href="item_wheat.html">wheat</a> and strawberries in autumn. They stop growing in winter. You can pick strawberries all spring, and wheat at the end of spring.</p>
 </section>
 <section id="crops"><h2>Crops</h2>
 <div class="wide"><table class="sorts">
@@ -55,13 +51,22 @@
 <tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="2">Autumn, Winter, Spring</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
 <tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="2">Autumn, Winter, Spring</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
 </tbody></table></div>
-<p>Pickling comes later in the game. 5 of one crop and 1 sea salt make 5 pickles in 3 days.</p>
+<p>You can make pickles later in the game.</p>
+<p>Use 5 of the same crop and 1 <a href="item_sea_salt.html">sea salt</a>. After 3 days you get 5 pickles.</p>
+</section>
+<section id="good_and_fine_crops"><h2>Good and fine crops</h2>
+<p>A crop can be plain, good or fine. You see it in the name, such as Good <a href="item_turnip.html">turnip</a> or Fine turnip.</p>
+<p>To grow a good crop, water it every day or use <a href="item_fertilizer.html">seaweed fertilizer</a> once. To grow a fine crop, do both. Rain counts as water.</p>
+<p>Good crops sell for 25% more. Fine crops sell for 70% more. People also like them more as gifts.</p>
+<p>Good and fine crops stay good and fine when you grill them. They do not when you dry them, pickle them or make wine.</p>
+<p>If you can pick a plant more than once, the fertilizer counts only the first time.</p>
 </section>
 <section id="fruit"><h2>Fruit</h2>
-<p>Hoe the grass, then plant a sapling in it.</p>
-<p>Leave 2 empty tiles between fruit trees, and 1 to any other tree, or the later one will not grow. A tree rests in winter, and fruits as soon as it is grown, if its ripe days are on.</p>
-<p>In its ripe days a tree ripens one fruit each morning, and holds up to 4.</p>
-<p>Other trees drop seeds, and a felled one leaves one. Hoe the ground to plant it.</p>
+<p>Dig the grass with the hoe, then plant a sapling.</p>
+<p>Leave 2 empty tiles between two fruit trees, and 1 between a fruit tree and any other tree. If trees are too close, the one you planted later does not grow.</p>
+<p>Trees do not grow in winter.</p>
+<p>When its fruit is in season, a grown tree gives one fruit each morning. It can hold up to 4.</p>
+<p>You can grow other trees from seed too. Pick up seeds under trees, or cut a tree down to get one.</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Ripe</th><th scope="col">Sapling</th><th scope="col">Sells</th><th scope="col">Wine</th></tr></thead>
 <tbody>
@@ -70,7 +75,11 @@
 <tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry.png" alt="" /><span>Mulberry</span></a></th><td><span data-sort="118">Summer 18 - 28</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon.png" alt="" /><span>Persimmon</span></a></th><td><span data-sort="208">Autumn 8 - 18</span></td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
 </tbody></table></div>
-<p>Wine comes later in the game. 10 of one fruit make 2 bottles in 7 days. The price is for one bottle.</p>
+<p>You can make wine later in the game.</p>
+<p>Use 10 of the same fruit. After 7 days you get 2 bottles. The price shown is for one bottle.</p>
+</section>
+<section id="space_for_fruit_trees"><h2>Space for fruit trees</h2>
+<figure><div class="field" role="img" aria-label="Space for fruit trees" style="--across:8"><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><em class="room first" style="left: calc(2 * var(--t)); top: calc(3 * var(--t)); width: calc(1 * var(--t))"></em><em class="room then" style="left: calc(2 * var(--t)); top: calc(3 * var(--t)); width: calc(2 * var(--t))"></em><em class="tree " style="left: calc(0.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('pictures/tree_grown.png')"></em><em class="tree first" style="left: calc(2.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('pictures/tree_young.png')"></em><em class="stuck first" style="left: calc(3 * var(--t)); top: calc(3 * var(--t))"></em><em class="tree then" style="left: calc(3.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('pictures/tree_grown.png')"></em></div><figcaption><span class="lit_first">1 One empty tile: the second tree does not grow</span><span class="lit_then">2 Two empty tiles: both trees grow</span></figcaption></figure>
 </section>
 </main>
 </body>

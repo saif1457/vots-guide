@@ -14,25 +14,21 @@
 <search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../crops.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
-<nav><a href="index.html">はじめに</a>
-<a href="map.html">地図</a>
-<a href="seasons.html">季節</a>
+<nav><div class="tabs"><a href="index.html">はじめに</a>
+<a href="map.html">谷</a>
 <a href="how.html">やりかた</a>
-<a href="crops.html" aria-current="page">作物</a>
-<a href="items.html">物とねだん</a>
-<a href="bay.html">海</a>
-<a href="shop.html">店</a>
-<a href="people.html">村の人</a>
-<a href="quests.html">たのみ</a></nav>
-<main>
+<a href="crops.html" aria-current="page">物</a>
+<a href="people.html">村</a></div>
+<ul class="pages"><li><a href="crops.html" aria-current="page">作物</a></li><li><a href="items.html">物とねだん</a></li><li><a href="shop.html">店</a></li></ul></nav>
+<main data-page="crops">
 <h1>作物</h1>
 <section id="how_to_grow"><h2>育てかた</h2>
-<p>水をやった日の夜に、1日ぶん育ちます。雨の日は、水やりはいりません。</p>
+<p>毎日、水をやります。雨の日は、水やりはいりません。</p>
 <p>無人販売所には、今の季節の種だけがあります。季節が終わる前に育たない種は、うえられません。</p>
-<p>海草のこやしを使うと、1日ぶん育ちます。作物1つに1回。</p>
-<p>コールドフレームをかぶせた作物は、季節が変わっても3日生きます。フレーム1つに作物1つ。一度とった株は、かれます。</p>
-<p>何度もとれる作物は、とったあとも立っていて、また実がなります。くわでぬけます。</p>
-<p>コムギとイチゴは秋にうえます。冬は雪の下でねむります。イチゴは春に、コムギは春の終わりにとれます。</p>
+<p>季節が終わると、次の季節に育たない作物は、かれます。<a href="item_reed_screen.html">コールドフレーム</a>をかぶせた作物は、次の季節に入っても3日生きます。1つのフレームに、作物は1つです。一度とった株には、ききません。</p>
+<p>何度もとれる作物は、とったあとも、また実がなります。ぬく時は、つるはしを使います。</p>
+<p>海草のこやしを使うと、1日早く育ちます。作物1つに1回だけ使えます。</p>
+<p><a href="item_wheat.html">コムギ</a>と<a href="item_strawberry.html">イチゴ</a>は秋にうえます。冬は育ちません。イチゴは春のあいだ、コムギは春の終わりにとれます。</p>
 </section>
 <section id="crops"><h2>作物</h2>
 <div class="wide"><table class="sorts">
@@ -55,13 +51,22 @@
 <tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td><span data-sort="2">秋、冬、春</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td><td>-</td><td>-</td></tr>
 <tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td><span data-sort="2">秋、冬、春</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td><td>-</td><td>-</td><td>-</td></tr>
 </tbody></table></div>
-<p>つけ物は、ゲームの先でできるようになります。同じ作物5つと塩1つで、3日後に5つできます。</p>
+<p>つけ物は、ゲームの先で作れます。</p>
+<p>同じ作物5つと海の塩1つで、3日後につけ物が5つできます。</p>
+</section>
+<section id="good_and_fine_crops"><h2>よい作物、極上の作物</h2>
+<p>畑の作物には、ふつう、よい、極上の三つがあります。名前に「よい」「極上の」とつきます。</p>
+<p>育つあいだ、毎日水をやるか、雨がふると、「よい」になります。海草のこやしを1回やっても、「よい」になります。両方で「極上」です。</p>
+<p>よい物は25%、極上の物は70%高く売れます。おくり物にしても、よろこばれます。</p>
+<p>焼いても、よさはのこります。干した物、つけ物、果実酒にすると、なくなります。</p>
+<p>何度もとれる作物では、こやしがきくのは、さいしょにとる時だけです。</p>
 </section>
 <section id="fruit"><h2>くだもの</h2>
-<p>くわでたがやした土に、なえ木をうえます。</p>
-<p>くだものの木どうしのあいだは2マス、ほかの木とは1マスあけます。近いと、あとの木は育ちません。冬も育ちません。育ちきれば、その年から実がなります。</p>
-<p>実がなる日には、毎朝1つ、4つまでなります。</p>
-<p>ほかの木はたねを落とし、切るとたねが1つのこります。たがやした土にうえます。</p>
+<p>くわで草をたがやして、なえ木をうえます。</p>
+<p>くだものの木どうしは2マス、ほかの木とは1マスあけます。近すぎると、あとからうえた木は育ちません。</p>
+<p>冬は、木は育ちません。</p>
+<p>実がなる日には、毎朝1つなります。木には4つまでのこります。</p>
+<p>ほかの木も、種から育てられます。木の下に落ちた種をひろうか、木を切ると、種が手に入ります。</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">実がなる日</th><th scope="col">なえ木</th><th scope="col">売る</th><th scope="col">果実酒</th></tr></thead>
 <tbody>
@@ -70,7 +75,11 @@
 <tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry.png" alt="" /><span>クワの実</span></a></th><td><span data-sort="118">夏 18 - 28</span></td><td><span class="yen">¥150</span></td><td><span class="yen">¥10</span></td><td><span class="yen">¥1,500</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="../pictures/persimmon.png" alt="" /><span>カキ</span></a></th><td><span data-sort="208">秋 8 - 18</span></td><td><span class="yen">¥400</span></td><td><span class="yen">¥30</span></td><td><span class="yen">¥1,500</span></td></tr>
 </tbody></table></div>
-<p>果実酒は、ゲームの先で作れます。同じくだもの10こで、7日後に2本できます。ねだんは1本ぶんです。</p>
+<p>果実酒は、ゲームの先で作れます。</p>
+<p>同じくだもの10こで、7日後に2本できます。ねだんは1本ぶんです。</p>
+</section>
+<section id="space_for_fruit_trees"><h2>木のあいだ</h2>
+<figure><div class="field" role="img" aria-label="木のあいだ" style="--across:8"><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><b><i class="ground_tile" style="--at:0"></i></b><em class="room first" style="left: calc(2 * var(--t)); top: calc(3 * var(--t)); width: calc(1 * var(--t))"></em><em class="room then" style="left: calc(2 * var(--t)); top: calc(3 * var(--t)); width: calc(2 * var(--t))"></em><em class="tree " style="left: calc(0.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('../pictures/tree_grown.png')"></em><em class="tree first" style="left: calc(2.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('../pictures/tree_young.png')"></em><em class="stuck first" style="left: calc(3 * var(--t)); top: calc(3 * var(--t))"></em><em class="tree then" style="left: calc(3.5 * var(--t)); top: calc(1 * var(--t)); --at: 1; background-image: url('../pictures/tree_grown.png')"></em></div><figcaption><span class="lit_first">1 あいだ1マス：あとの木は育たない</span><span class="lit_then">2 あいだ2マス：どちらも育つ</span></figcaption></figure>
 </section>
 </main>
 </body>

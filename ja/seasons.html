@@ -14,37 +14,29 @@
 <search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../seasons.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
-<nav><a href="index.html">はじめに</a>
-<a href="map.html">地図</a>
-<a href="seasons.html" aria-current="page">季節</a>
+<nav><div class="tabs"><a href="index.html">はじめに</a>
+<a href="map.html" aria-current="page">谷</a>
 <a href="how.html">やりかた</a>
-<a href="crops.html">作物</a>
-<a href="items.html">物とねだん</a>
-<a href="bay.html">海</a>
-<a href="shop.html">店</a>
-<a href="people.html">村の人</a>
-<a href="quests.html">たのみ</a></nav>
-<main>
+<a href="crops.html">物</a>
+<a href="people.html">村</a></div>
+<ul class="pages"><li><a href="map.html">地図</a></li><li><a href="seasons.html" aria-current="page">季節</a></li><li><a href="bay.html">海</a></li></ul></nav>
+<main data-page="seasons">
 <h1>季節</h1>
-<p class="jumps"><a href="#spring">春</a>
-<a href="#summer">夏</a>
-<a href="#autumn">秋</a>
-<a href="#winter">冬</a>
-<a href="#weather">天気</a>
-<a href="#storms_and_typhoons">嵐と台風</a>
-<a href="#sheltering_crops">作物を守る</a>
-<a href="#making_use_of_a_storm">嵐を使う</a></p>
+<div class="tiles"><a class="tile" href="#spring">春</a>
+<a class="tile" href="#summer">夏</a>
+<a class="tile" href="#autumn">秋</a>
+<a class="tile" href="#winter">冬</a></div>
 <section><p>「うえられる日」は、その季節の何日までうえられるかです。毎日水をやれば、間に合います。</p>
-<p>日数の（+）は、一度とったあと、次の実がなるまでの日数です。</p></section>
+<p>日数の（+）は、一度とったあと、次の実がなるまでの日数です。</p><label class="today" hidden>今日は何日ですか。まにあう物だけを見せます。 <input type="number" min="1" max="28" /></label></section>
 <section id="spring"><h2>春</h2>
 <p class="skies"><span><span class="thing"><i class="sky" style="--at:0"></i>晴れ</span> 64%</span> <span><span class="thing"><i class="sky" style="--at:1"></i>雨</span> 25%</span> <span><span class="thing"><i class="sky" style="--at:2"></i>嵐</span> 5%</span> <span><span class="thing"><i class="sky" style="--at:5"></i>霧</span> 6%</span></p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">うえられる日</th><th scope="col">日数</th><th scope="col">種</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td>24</td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td>19</td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td><span data-sort="29">いつでも</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td><span data-sort="29">いつでも</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-to="24">24</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td><span data-to="19">19</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td><span data-sort="30">うえる季節 秋</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
 <tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td><span data-sort="30">うえる季節 秋</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
 </tbody></table></div>
@@ -55,21 +47,21 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">うえられる日</th><th scope="col">日数</th><th scope="col">種</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td>25</td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td>23</td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber.png" alt="" /><span>キュウリ</span></a></th><td>22</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td><span data-sort="29">いつでも</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon.png" alt="" /><span>スイカ</span></a></th><td>16</td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td><span data-sort="29">いつでも</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td><span data-sort="29">いつでも</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td><span data-sort="29">いつでも</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="../pictures/radish.png" alt="" /><span>ラディッシュ</span></a></th><td><span data-to="25">25</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span></a></th><td><span data-to="23">23</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="../pictures/cucumber.png" alt="" /><span>キュウリ</span></a></th><td><span data-to="22">22</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="../pictures/watermelon.png" alt="" /><span>スイカ</span></a></th><td><span data-to="16">16</span></td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
 </tbody></table></div>
 <div class="wide"><table>
 <thead><tr><th scope="col">名前</th><th scope="col">実がなる日</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry.png" alt="" /><span>サクランボ</span></a></th><td>1 - 10</td><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="../pictures/loquat.png" alt="" /><span>ビワ</span></a></th><td>9 - 19</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry.png" alt="" /><span>クワの実</span></a></th><td>18 - 28</td><td><span class="yen">¥10</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="../pictures/cherry.png" alt="" /><span>サクランボ</span></a></th><td><span data-from="1" data-to="10">1 - 10</span></td><td><span class="yen">¥15</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="../pictures/loquat.png" alt="" /><span>ビワ</span></a></th><td><span data-from="9" data-to="19">9 - 19</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="../pictures/mulberry.png" alt="" /><span>クワの実</span></a></th><td><span data-from="18" data-to="28">18 - 28</span></td><td><span class="yen">¥10</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="autumn"><h2>秋</h2>
@@ -77,22 +69,22 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">うえられる日</th><th scope="col">日数</th><th scope="col">種</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-sort="29">いつでも</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td>20</td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td>14</td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td>22</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td>18</td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td><span data-sort="29">いつでも</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td><span data-sort="29">いつでも</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td><span data-sort="29">いつでも</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td><span data-sort="29">いつでも</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td><span data-sort="29">いつでも</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td><span data-sort="29">いつでも</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="../pictures/eggplant.png" alt="" /><span>ナス</span></a></th><td><span data-to="20">20</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="../pictures/soybeans.png" alt="" /><span>ダイズ</span></a></th><td><span data-to="14">14</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span></a></th><td><span data-to="22">22</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="../pictures/sweet_potato.png" alt="" /><span>サツマイモ</span></a></th><td><span data-to="18">18</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="../pictures/wheat.png" alt="" /><span>コムギ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="../pictures/strawberry.png" alt="" /><span>イチゴ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
 </tbody></table></div>
 <div class="wide"><table>
 <thead><tr><th scope="col">名前</th><th scope="col">実がなる日</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="../pictures/persimmon.png" alt="" /><span>カキ</span></a></th><td>8 - 18</td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="../pictures/persimmon.png" alt="" /><span>カキ</span></a></th><td><span data-from="8" data-to="18">8 - 18</span></td><td><span class="yen">¥30</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="winter"><h2>冬</h2>
@@ -100,12 +92,12 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">うえられる日</th><th scope="col">日数</th><th scope="col">種</th><th scope="col">売る</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-sort="29">いつでも</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td><span data-sort="29">いつでも</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td>21</td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td>23</td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td>25</td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td>21</td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="../pictures/turnip.png" alt="" /><span>カブ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="../pictures/cabbage.png" alt="" /><span>キャベツ</span></a></th><td><span data-sort="29" data-to="28">いつでも</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="../pictures/daikon.png" alt="" /><span>大根</span></a></th><td><span data-to="21">21</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="../pictures/spinach.png" alt="" /><span>ほうれん草</span></a></th><td><span data-to="23">23</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="../pictures/komatsuna.png" alt="" /><span>コマツナ</span></a></th><td><span data-to="25">25</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="../pictures/negi.png" alt="" /><span>ネギ</span></a></th><td><span data-to="21">21</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
 </tbody></table></div>
 
 </section>
@@ -128,7 +120,7 @@
 <p>嵐と台風の日、渡辺さんの店は休みです。前の日に買いましょう。</p>
 <p>次の朝、浜に物が流れつきます。嵐で6つ、台風で10つ。海のごみもふえます。</p>
 </section>
-<section id="sheltering_crops"><h2>作物を守る</h2>
+<section id="protecting_your_crops"><h2>作物を守る</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">名前</th><th scope="col">使いかた</th></tr></thead>
 <tbody>
@@ -138,7 +130,7 @@
 <tr><th scope="row"><a class="thing" href="item_big_windbreak.html"><img src="../pictures/big_windbreak.png" alt="" /><span>大きい竹の風よけ</span></a></th><td>海と反対のほうへ5マス、はば3マスを嵐から守る。</td></tr>
 </tbody></table></div>
 </section>
-<section id="making_use_of_a_storm"><h2>嵐を使う</h2>
+<section id="useful_in_a_storm"><h2>嵐を使う</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">名前</th><th scope="col">使いかた</th></tr></thead>
 <tbody>

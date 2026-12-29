@@ -14,18 +14,33 @@
 <search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../index.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
-<nav><a href="index.html" aria-current="page">はじめに</a>
-<a href="map.html">地図</a>
-<a href="seasons.html">季節</a>
+<nav><div class="tabs"><a href="index.html" aria-current="page">はじめに</a>
+<a href="map.html">谷</a>
 <a href="how.html">やりかた</a>
-<a href="crops.html">作物</a>
-<a href="items.html">物とねだん</a>
-<a href="bay.html">海</a>
-<a href="shop.html">店</a>
-<a href="people.html">村の人</a>
-<a href="quests.html">たのみ</a></nav>
-<main>
+<a href="crops.html">物</a>
+<a href="people.html">村</a></div>
+<ul class="pages"><li><a href="index.html" aria-current="page">はじめに</a></li><li><a href="news.html">新しくなったこと</a></li></ul></nav>
+<main data-page="index">
 <h1>はじめに</h1>
+<a class="banner" href="map.html"><img src="../pictures/map.png" alt="地図" /></a>
+<section id="your_first_day"><h2>さいしょの日</h2>
+<ol class="steps"><li><b aria-hidden="true">1</b><img src="../pictures/turnip_seeds.png" alt="" /><div>200円、<a href="item_turnip.html">カブ</a>の種6つ、くわ、じょうろを持って始まります。 <a href="items.html">くわしく</a></div></li>
+<li><b aria-hidden="true">2</b><img src="../pictures/watering_can.png" alt="" /><div>くわで草をたがやし、種をうえ、じょうろで水をやります。じょうろは水のある所でいっぱいにできます。 <a href="crops.html#how_to_grow">くわしく</a></div></li>
+<li><b aria-hidden="true">3</b><i class="head" style="background-image: url('../pictures/watanabe.png')"></i><div>渡辺さんに話しかけると、さいしょの仕事をくれます。 <a href="people.html">くわしく</a></div></li>
+<li><b aria-hidden="true">4</b><img src="../pictures/coins.png" alt="" /><div>売る時は、無人販売所のとなりの出荷箱へ。お金はすぐ入ります。 <a href="how.html#selling">くわしく</a></div></li>
+<li><b aria-hidden="true">5</b><i class="spot" style="background-image: url('../pictures/map.png'); --x: -216px; --y: -66px"></i><div>家の中のふとんで寝ると、次の日になります。 <a href="map.html#house">くわしく</a></div></li></ol>
+</section>
+<section id="find_out_more"><h2>もっと知る</h2>
+<div class="tiles"><a class="tile" href="map.html"><i class="spot" style="background-image: url('../pictures/map.png'); --x: -216px; --y: -66px"></i><span>地図</span></a>
+<a class="tile" href="seasons.html"><img src="../pictures/strawberry.png" alt="" /><span>季節</span></a>
+<a class="tile" href="how.html"><img src="../pictures/grill.png" alt="" /><span>やりかた</span></a>
+<a class="tile" href="crops.html"><img src="../pictures/turnip.png" alt="" /><span>作物</span></a>
+<a class="tile" href="bay.html"><img src="../pictures/crab.png" alt="" /><span>海</span></a>
+<a class="tile" href="people.html"><img src="../pictures/shell.png" alt="" /><span>村の人</span></a>
+<a class="tile" href="quests.html"><img src="../pictures/chest.png" alt="" /><span>たのみ</span></a>
+<a class="tile" href="shop.html"><img src="../pictures/coins.png" alt="" /><span>店</span></a>
+<a class="tile" href="news.html"><img src="../pictures/turnip_seeds.png" alt="" /><span>新しくなったこと</span></a></div>
+</section>
 <section id="controls"><h2>キー</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">キー</th><th scope="col">できる事</th></tr></thead>
@@ -37,23 +52,10 @@
 <tr><th scope="row"><kbd>M</kbd></th><td>メニューを開く。</td></tr>
 </tbody></table></div>
 </section>
-<section id="your_first_day"><h2>さいしょの日</h2>
-<ol><li>200円、カブの種6つ、くわ、じょうろを持って始まります。</li>
-<li>くわで草をたがやし、種をうえ、じょうろで水をやります。じょうろは水のある所でいっぱいにできます。</li>
-<li>渡辺さんに話しかけると、さいしょの仕事をくれます。</li>
-<li>売る時は、無人販売所のとなりの出荷箱へ。お金はすぐ入ります。</li>
-<li>家の中のふとんで寝ると、次の日になります。</li></ol>
-</section>
 <section id="days_and_seasons"><h2>一日と季節</h2>
 <p>一日は6:00から夜の2:00まで。本当の時間で14分です。2:00になると、たおれて、ふとんで目がさめます。</p>
 <p>季節は28日ずつ。季節が終わると、その季節の作物はかれます。</p>
 <p>時計に、今日と明日の天気が出ます。</p>
-</section>
-<section id="grill_and_dry"><h2>焼く、干す</h2>
-<p>作物と海の物は、焼くと高く売れます。米は焼けません。グリルは渡辺さんの店で300円。もやす物は自分で入れます。1つ焼くのに10分。</p>
-<p>雨の日はグリルが使えません。家の中のかまどで焼きましょう。かまども同じです。</p>
-<p>焼いた物をもう一回焼くと、こげます。</p>
-<p>干し台は500円。晴れた朝にできあがります。</p>
 </section>
 </main>
 </body>

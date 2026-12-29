@@ -14,18 +14,33 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/index.html">日本語</a></p>
 </header>
-<nav><a href="index.html" aria-current="page">Start</a>
-<a href="map.html">Map</a>
-<a href="seasons.html">Seasons</a>
+<nav><div class="tabs"><a href="index.html" aria-current="page">Start</a>
+<a href="map.html">Valley</a>
 <a href="how.html">How to</a>
-<a href="crops.html">Crops</a>
-<a href="items.html">Items</a>
-<a href="bay.html">The bay</a>
-<a href="shop.html">The shop</a>
-<a href="people.html">People</a>
-<a href="quests.html">Quests</a></nav>
-<main>
+<a href="crops.html">Things</a>
+<a href="people.html">Village</a></div>
+<ul class="pages"><li><a href="index.html" aria-current="page">Getting started</a></li><li><a href="news.html">What is new</a></li></ul></nav>
+<main data-page="index">
 <h1>Getting started</h1>
+<a class="banner" href="map.html"><img src="pictures/map.png" alt="Map" /></a>
+<section id="your_first_day"><h2>Your first day</h2>
+<ol class="steps"><li><b aria-hidden="true">1</b><img src="pictures/turnip_seeds.png" alt="" /><div>You start with 200 yen, 6 <a href="item_turnip.html">turnip seeds</a>, a hoe and a watering can. <a href="items.html">Read more</a></div></li>
+<li><b aria-hidden="true">2</b><img src="pictures/watering_can.png" alt="" /><div>Dig the grass with the hoe, plant the seeds and water them. You can fill the can at any water. <a href="crops.html#how_to_grow">Read more</a></div></li>
+<li><b aria-hidden="true">3</b><i class="head" style="background-image: url('pictures/watanabe.png')"></i><div>Talk to Watanabe-san. He gives you small jobs and pays you for them. <a href="people.html">Read more</a></div></li>
+<li><b aria-hidden="true">4</b><img src="pictures/coins.png" alt="" /><div>Sell things at the shipping box, next to the seed stall. You get the money at once. <a href="how.html#selling">Read more</a></div></li>
+<li><b aria-hidden="true">5</b><i class="spot" style="background-image: url('pictures/map.png'); --x: -216px; --y: -66px"></i><div>Go to bed in your house to start the next day. <a href="map.html#house">Read more</a></div></li></ol>
+</section>
+<section id="find_out_more"><h2>Find out more</h2>
+<div class="tiles"><a class="tile" href="map.html"><i class="spot" style="background-image: url('pictures/map.png'); --x: -216px; --y: -66px"></i><span>Map</span></a>
+<a class="tile" href="seasons.html"><img src="pictures/strawberry.png" alt="" /><span>Seasons</span></a>
+<a class="tile" href="how.html"><img src="pictures/grill.png" alt="" /><span>How to</span></a>
+<a class="tile" href="crops.html"><img src="pictures/turnip.png" alt="" /><span>Crops</span></a>
+<a class="tile" href="bay.html"><img src="pictures/crab.png" alt="" /><span>The bay</span></a>
+<a class="tile" href="people.html"><img src="pictures/shell.png" alt="" /><span>People</span></a>
+<a class="tile" href="quests.html"><img src="pictures/chest.png" alt="" /><span>Quests</span></a>
+<a class="tile" href="shop.html"><img src="pictures/coins.png" alt="" /><span>The shop</span></a>
+<a class="tile" href="news.html"><img src="pictures/turnip_seeds.png" alt="" /><span>What is new</span></a></div>
+</section>
 <section id="controls"><h2>Controls</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead>
@@ -37,23 +52,11 @@
 <tr><th scope="row"><kbd>M</kbd></th><td>Open the menu.</td></tr>
 </tbody></table></div>
 </section>
-<section id="your_first_day"><h2>Your first day</h2>
-<ol><li>You start with 200 yen, 6 turnip seeds, a hoe and a watering can.</li>
-<li>Hoe the grass, plant the seeds and water them with the can. Fill the can at any water.</li>
-<li>Talk to Watanabe-san. He has first errands for you, and they pay.</li>
-<li>To sell, go to the shipping box beside the seed stall. It pays at once.</li>
-<li>Sleep in the futon inside your house to start the next day.</li></ol>
-</section>
 <section id="days_and_seasons"><h2>Days and seasons</h2>
-<p>A day runs from 6:00 to 2:00 at night, about 14 real minutes. At 2:00 you pass out, and wake in the futon.</p>
-<p>Each season has 28 days. When it ends, crops that do not grow in the next one wither.</p>
-<p>The clock shows the weather for today and for tomorrow.</p>
-</section>
-<section id="grill_and_dry"><h2>Grill and dry</h2>
-<p>Crops and seafood sell for more grilled, but rice cannot be grilled. Watanabe-san sells a grill for 300 yen. You put in what it burns. Each piece takes 10 minutes.</p>
-<p>A grill will not light in the rain. Use the clay stove in your house instead. It works the same way.</p>
-<p>Grill a thing twice and it burns.</p>
-<p>A drying rack costs 500 yen. A sunny morning dries what hangs on it.</p>
+<p>A day starts at 6:00 and ends at 2:00 at night. That is about 14 minutes of real time.</p>
+<p>If you are still awake at 2:00, you pass out and wake up in bed.</p>
+<p>A season is 28 days long.</p>
+<p>The clock shows today's weather and tomorrow's.</p>
 </section>
 </main>
 </body>

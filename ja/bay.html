@@ -14,30 +14,20 @@
 <search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../bay.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
-<nav><a href="index.html">はじめに</a>
-<a href="map.html">地図</a>
-<a href="seasons.html">季節</a>
+<nav><div class="tabs"><a href="index.html">はじめに</a>
+<a href="map.html" aria-current="page">谷</a>
 <a href="how.html">やりかた</a>
-<a href="crops.html">作物</a>
-<a href="items.html">物とねだん</a>
-<a href="bay.html" aria-current="page">海</a>
-<a href="shop.html">店</a>
-<a href="people.html">村の人</a>
-<a href="quests.html">たのみ</a></nav>
-<main>
+<a href="crops.html">物</a>
+<a href="people.html">村</a></div>
+<ul class="pages"><li><a href="map.html">地図</a></li><li><a href="seasons.html">季節</a></li><li><a href="bay.html" aria-current="page">海</a></li></ul></nav>
+<main data-page="bay">
 <h1>海</h1>
-<p class="jumps"><a href="#tides">潮</a>
-<a href="#what_lives_there">生き物</a>
-<a href="#the_bays_health">海の元気</a>
-<a href="#bringing_the_bay_back">海をなおす</a>
-<a href="#litter">海のごみ</a>
-<a href="#the_lobster_pot">かご</a></p>
 <section id="tides"><h2>潮</h2>
 <p>潮は約6時間ごとに変わります。時計で見られます。</p>
 <p>満潮の時、浅瀬は深くて、とれません。たも網（400円）があれば、とれます。</p>
 </section>
-<section id="what_lives_there"><h2>生き物</h2>
-<p>クロダイとタコは、元気が70より上の海にだけ来ます。</p>
+<section id="plants_and_animals"><h2>生き物</h2>
+<p><a href="item_kurodai.html">クロダイ</a>と<a href="item_octopus.html">タコ</a>は、元気が70か、それより上の海にだけ来ます。</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">場所</th><th scope="col">できる事</th><th scope="col">売る</th><th scope="col">焼く</th></tr></thead>
 <tbody>
@@ -54,17 +44,17 @@
 </section>
 <section id="the_bays_health"><h2>海の元気</h2>
 <p>干潟、磯、浅瀬に、それぞれ0から100の元気があります。はじめは10から20です。</p>
-<p>1日にとる物が2つまでで、ごみがなければ、夜のあいだに元気になります。弱っている海は2、元気な海は0.8ぐらい。</p>
-<p>1つとると0.5へります。海草は2倍。ごみは、1つにつき毎晩0.3へらします。</p>
-<p>ウニなどがふえすぎると、海草がへります。その時は、とると海が元気になります。</p>
-<p>アサリ、カキ、サザエ、ウニ、ワカメは、生きているまま海にかえせます。</p>
+<p>元気にするには、1日にとる物を2つまでにして、ごみをぜんぶひろいます。夜のあいだに、弱っている海は2、元気な海は0.8ぐらいふえます。</p>
+<p>1つとると0.5へります。海草は2倍へります。ごみは、1つにつき毎晩0.3へらします。</p>
+<p><a href="item_sea_urchin.html">ウニ</a>などがふえすぎると、海草がへります。その時は、ウニをとると、海が元気になります。</p>
+<p><a href="item_asari.html">アサリ</a>、カキ、<a href="item_sazae.html">サザエ</a>、<a href="item_sea_urchin.html">ウニ</a>、<a href="item_wakame.html">ワカメ</a>は、生きているまま海にかえせます。</p>
 </section>
-<section id="bringing_the_bay_back"><h2>海をなおす</h2>
+<section id="helping_the_bay_recover"><h2>海をなおす</h2>
 <p>アマモのなえは80円。干潟か浅瀬にうえると、5日で根づき、毎晩0.25元気になります。1つの海に8つまで。</p>
 <p>カキを焼くと、からがのこります。6つでカキのすみかができます。磯か浅瀬に置くと、毎晩0.45元気になります。1つの海に2つまで。</p>
 </section>
 <section id="litter"><h2>海のごみ</h2>
-<p>同じごみ5つをリサイクル箱（350円）に入れると、次の朝、使える物になります。</p>
+<p>同じごみ5つを<a href="item_recycling_bin.html">リサイクル箱</a>（350円）に入れると、次の朝、使える物になります。</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">名前</th><th scope="col">リサイクルすると</th><th scope="col">売る</th></tr></thead>
 <tbody>
@@ -76,7 +66,9 @@
 </tbody></table></div>
 </section>
 <section id="the_lobster_pot"><h2>かご</h2>
-<p>深い海の近くでEを押すと、かごを入れられます。毎朝30%で何か入っています。ごみの時もあります。</p>
+<p>深い海の近くでEをおすと、かごを入れられます。</p>
+<p>毎朝、30%で何か入っています。ごみの時もあります。</p>
+<p><a href="item_lobster.html">イセエビ</a>と<a href="item_octopus.html">タコ</a>は、三つの海の元気のへいきんが、70か、それより上の時だけ入ります。</p>
 <div class="wide"><table>
 <thead><tr><th scope="col">名前</th><th scope="col">売る</th><th scope="col">焼く</th></tr></thead>
 <tbody>

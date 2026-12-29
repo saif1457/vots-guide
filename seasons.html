@@ -14,39 +14,31 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/seasons.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Start</a>
-<a href="map.html">Map</a>
-<a href="seasons.html" aria-current="page">Seasons</a>
+<nav><div class="tabs"><a href="index.html">Start</a>
+<a href="map.html" aria-current="page">Valley</a>
 <a href="how.html">How to</a>
-<a href="crops.html">Crops</a>
-<a href="items.html">Items</a>
-<a href="bay.html">The bay</a>
-<a href="shop.html">The shop</a>
-<a href="people.html">People</a>
-<a href="quests.html">Quests</a></nav>
-<main>
+<a href="crops.html">Things</a>
+<a href="people.html">Village</a></div>
+<ul class="pages"><li><a href="map.html">Map</a></li><li><a href="seasons.html" aria-current="page">Seasons</a></li><li><a href="bay.html">The bay</a></li></ul></nav>
+<main data-page="seasons">
 <h1>Seasons</h1>
-<p class="jumps"><a href="#spring">Spring</a>
-<a href="#summer">Summer</a>
-<a href="#autumn">Autumn</a>
-<a href="#winter">Winter</a>
-<a href="#weather">Weather</a>
-<a href="#storms_and_typhoons">Storms and typhoons</a>
-<a href="#sheltering_crops">Sheltering crops</a>
-<a href="#making_use_of_a_storm">Making use of a storm</a></p>
-<section><p>Plant by is the last day of the season on which a seed still has time to ripen, if it is watered every day.</p>
-<p>A second number in Days is how long until the plant fruits again.</p></section>
+<div class="tiles"><a class="tile" href="#spring">Spring</a>
+<a class="tile" href="#summer">Summer</a>
+<a class="tile" href="#autumn">Autumn</a>
+<a class="tile" href="#winter">Winter</a></div>
+<section><p>Plant by shows the last day you can plant each crop, if you water it every day.</p>
+<p>If Days has a second number, you can pick the plant again after that many days.</p><label class="today" hidden>What day is it? Enter it to see only what you can still plant or pick. <input type="number" min="1" max="28" /></label></section>
 <section id="spring"><h2>Spring</h2>
 <p class="skies"><span><span class="thing"><i class="sky" style="--at:0"></i>Sunny</span> 64%</span> <span><span class="thing"><i class="sky" style="--at:1"></i>Rain</span> 25%</span> <span><span class="thing"><i class="sky" style="--at:2"></i>Storm</span> 5%</span> <span><span class="thing"><i class="sky" style="--at:5"></i>Fog</span> 6%</span></p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Plant by</th><th scope="col">Days</th><th scope="col">Seeds</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td>24</td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td>19</td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td><span data-sort="29">Any day</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td><span data-sort="29">Any day</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="30">Sown in autumn</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="30">Sown in autumn</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-to="24">24</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td><span data-to="19">19</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="30">Plant in autumn</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="30">Plant in autumn</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
 </tbody></table></div>
 
 </section>
@@ -55,21 +47,21 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Plant by</th><th scope="col">Days</th><th scope="col">Seeds</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td>25</td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td>23</td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber.png" alt="" /><span>Cucumber</span></a></th><td>22</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td><span data-sort="29">Any day</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon.png" alt="" /><span>Watermelon</span></a></th><td>16</td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td><span data-sort="29">Any day</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td><span data-sort="29">Any day</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td><span data-sort="29">Any day</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_radish.html"><img src="pictures/radish.png" alt="" /><span>Radish</span></a></th><td><span data-to="25">25</span></td><td>3</td><td><span class="yen">¥10</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span></a></th><td><span data-to="23">23</span></td><td>5 (+5)</td><td><span class="yen">¥50</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cucumber.html"><img src="pictures/cucumber.png" alt="" /><span>Cucumber</span></a></th><td><span data-to="22">22</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥55</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_watermelon.html"><img src="pictures/watermelon.png" alt="" /><span>Watermelon</span></a></th><td><span data-to="16">16</span></td><td>12</td><td><span class="yen">¥50</span></td><td><span class="yen">¥140</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
 </tbody></table></div>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Ripe</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry.png" alt="" /><span>Cherry</span></a></th><td>1 - 10</td><td><span class="yen">¥15</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat.png" alt="" /><span>Loquat</span></a></th><td>9 - 19</td><td><span class="yen">¥20</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry.png" alt="" /><span>Mulberry</span></a></th><td>18 - 28</td><td><span class="yen">¥10</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cherry.html"><img src="pictures/cherry.png" alt="" /><span>Cherry</span></a></th><td><span data-from="1" data-to="10">1 - 10</span></td><td><span class="yen">¥15</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_loquat.html"><img src="pictures/loquat.png" alt="" /><span>Loquat</span></a></th><td><span data-from="9" data-to="19">9 - 19</span></td><td><span class="yen">¥20</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_mulberry.html"><img src="pictures/mulberry.png" alt="" /><span>Mulberry</span></a></th><td><span data-from="18" data-to="28">18 - 28</span></td><td><span class="yen">¥10</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="autumn"><h2>Autumn</h2>
@@ -77,22 +69,22 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Plant by</th><th scope="col">Days</th><th scope="col">Seeds</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-sort="29">Any day</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td>20</td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td>14</td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td>22</td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td>18</td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td><span data-sort="29">Any day</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td><span data-sort="29">Any day</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td><span data-sort="29">Any day</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td><span data-sort="29">Any day</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="29">Any day</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="29">Any day</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_eggplant.html"><img src="pictures/eggplant.png" alt="" /><span>Eggplant</span></a></th><td><span data-to="20">20</span></td><td>8 (+4)</td><td><span class="yen">¥70</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_soybeans.html"><img src="pictures/soybeans.png" alt="" /><span>Soybeans</span></a></th><td><span data-to="14">14</span></td><td>14</td><td><span class="yen">¥40</span></td><td><span class="yen">¥110</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span></a></th><td><span data-to="22">22</span></td><td>6 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥50</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sweet_potato.html"><img src="pictures/sweet_potato.png" alt="" /><span>Sweet potato</span></a></th><td><span data-to="18">18</span></td><td>10</td><td><span class="yen">¥40</span></td><td><span class="yen">¥100</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_wheat.html"><img src="pictures/wheat.png" alt="" /><span>Wheat</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>23</td><td><span class="yen">¥30</span></td><td><span class="yen">¥140</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_strawberry.html"><img src="pictures/strawberry.png" alt="" /><span>Strawberry</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>7 (+3)</td><td><span class="yen">¥80</span></td><td><span class="yen">¥35</span></td></tr>
 </tbody></table></div>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Ripe</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon.png" alt="" /><span>Persimmon</span></a></th><td>8 - 18</td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_persimmon.html"><img src="pictures/persimmon.png" alt="" /><span>Persimmon</span></a></th><td><span data-from="8" data-to="18">8 - 18</span></td><td><span class="yen">¥30</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="winter"><h2>Winter</h2>
@@ -100,18 +92,18 @@
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Plant by</th><th scope="col">Days</th><th scope="col">Seeds</th><th scope="col">Sells</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-sort="29">Any day</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td><span data-sort="29">Any day</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td>21</td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td>23</td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td>25</td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td>21</td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_turnip.html"><img src="pictures/turnip.png" alt="" /><span>Turnip</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>4</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_cabbage.html"><img src="pictures/cabbage.png" alt="" /><span>Cabbage</span></a></th><td><span data-sort="29" data-to="28">Any day</span></td><td>9</td><td><span class="yen">¥40</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_daikon.html"><img src="pictures/daikon.png" alt="" /><span>Daikon</span></a></th><td><span data-to="21">21</span></td><td>7</td><td><span class="yen">¥35</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_spinach.html"><img src="pictures/spinach.png" alt="" /><span>Spinach</span></a></th><td><span data-to="23">23</span></td><td>5</td><td><span class="yen">¥25</span></td><td><span class="yen">¥45</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_komatsuna.html"><img src="pictures/komatsuna.png" alt="" /><span>Komatsuna</span></a></th><td><span data-to="25">25</span></td><td>3</td><td><span class="yen">¥12</span></td><td><span class="yen">¥22</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_negi.html"><img src="pictures/negi.png" alt="" /><span>Negi</span></a></th><td><span data-to="21">21</span></td><td>7 (+5)</td><td><span class="yen">¥60</span></td><td><span class="yen">¥30</span></td></tr>
 </tbody></table></div>
 
 </section>
 <section id="weather"><h2>Weather</h2>
 <p>The first day of a new game is always sunny.</p>
-<p>Summer and autumn each have at most 2 storms and 1 typhoon.</p>
+<p>Summer and autumn each have no more than 2 storms and 1 typhoon.</p>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Spring</th><th scope="col">Summer</th><th scope="col">Autumn</th><th scope="col">Winter</th></tr></thead>
 <tbody>
@@ -124,26 +116,26 @@
 </tbody></table></div>
 </section>
 <section id="storms_and_typhoons"><h2>Storms and typhoons</h2>
-<p>A storm destroys 15% of crops left in the open, and a typhoon 35%.</p>
-<p>Watanabe-san's shop stays shut on a storm or typhoon day. Buy what you need the day before.</p>
-<p>It leaves things on the beach: 6 after a storm, 10 after a typhoon. It brings more litter into the bay too.</p>
+<p>Protect your crops. A storm destroys 15% of crops with no protection, and a typhoon 35%.</p>
+<p>Buy what you need the day before. Watanabe-san's shop is closed on storm and typhoon days.</p>
+<p>Look on the beach the next morning. A storm leaves 6 things there, and a typhoon 10. It also brings more litter.</p>
 </section>
-<section id="sheltering_crops"><h2>Sheltering crops</h2>
+<section id="protecting_your_crops"><h2>Protecting your crops</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_straw.html"><img src="pictures/straw.png" alt="" /><span>Straw</span></a></th><td>Lay it over a growing crop before a storm.</td></tr>
-<tr><th scope="row"><a class="thing" href="item_straw_tent.html"><img src="pictures/straw_tent.png" alt="" /><span>Straw tent</span></a></th><td>made from straw and plant fibre; holds 2 stormy days or 1 typhoon day</td></tr>
+<tr><th scope="row"><a class="thing" href="item_straw_tent.html"><img src="pictures/straw_tent.png" alt="" /><span>Straw tent</span></a></th><td>made from <a href="item_straw.html">straw</a> and <a href="item_fibre.html">plant fibre</a>; holds 2 stormy days or 1 typhoon day</td></tr>
 <tr><th scope="row"><a class="thing" href="item_windbreak.html"><img src="pictures/windbreak.png" alt="" /><span>Bamboo windbreak</span></a></th><td>Shelters crops on the 8 tiles around it from every storm.</td></tr>
 <tr><th scope="row"><a class="thing" href="item_big_windbreak.html"><img src="pictures/big_windbreak.png" alt="" /><span>Big bamboo windbreak</span></a></th><td>Put it on the sea side. Shelters 5 tiles inland of it, 3 wide.</td></tr>
 </tbody></table></div>
 </section>
-<section id="making_use_of_a_storm"><h2>Making use of a storm</h2>
+<section id="useful_in_a_storm"><h2>Useful in a storm</h2>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">What it is for</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="thing" href="item_rain_barrel.html"><img src="pictures/rain_barrel.png" alt="" /><span>Rain barrel</span></a></th><td>Rain fills it. It feeds pipe beside it, and the can.</td></tr>
-<tr><th scope="row"><a class="thing" href="item_lightning_rod.html"><img src="pictures/lightning_rod.png" alt="" /><span>Lightning rod</span></a></th><td>In a storm, lightning may strike it and leave fallen fire.</td></tr>
+<tr><th scope="row"><a class="thing" href="item_lightning_rod.html"><img src="pictures/lightning_rod.png" alt="" /><span>Lightning rod</span></a></th><td>In a storm, lightning may strike it and leave <a href="item_sky_fire.html">fallen fire</a>.</td></tr>
 </tbody></table></div>
 </section>
 </main>

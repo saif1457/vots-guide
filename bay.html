@@ -14,57 +14,47 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/bay.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Start</a>
-<a href="map.html">Map</a>
-<a href="seasons.html">Seasons</a>
+<nav><div class="tabs"><a href="index.html">Start</a>
+<a href="map.html" aria-current="page">Valley</a>
 <a href="how.html">How to</a>
-<a href="crops.html">Crops</a>
-<a href="items.html">Items</a>
-<a href="bay.html" aria-current="page">The bay</a>
-<a href="shop.html">The shop</a>
-<a href="people.html">People</a>
-<a href="quests.html">Quests</a></nav>
-<main>
+<a href="crops.html">Things</a>
+<a href="people.html">Village</a></div>
+<ul class="pages"><li><a href="map.html">Map</a></li><li><a href="seasons.html">Seasons</a></li><li><a href="bay.html" aria-current="page">The bay</a></li></ul></nav>
+<main data-page="bay">
 <h1>The bay</h1>
-<p class="jumps"><a href="#tides">Tides</a>
-<a href="#what_lives_there">What lives there</a>
-<a href="#the_bays_health">The bay's health</a>
-<a href="#bringing_the_bay_back">Bringing the bay back</a>
-<a href="#litter">Litter</a>
-<a href="#the_lobster_pot">The lobster pot</a></p>
 <section id="tides"><h2>Tides</h2>
-<p>The tide turns about every 6 hours. The clock shows it.</p>
-<p>At high tide the shallows are too deep to gather in, unless you carry a landing net (400 yen).</p>
+<p>The tide goes in and out about every 6 hours. The clock shows it.</p>
+<p>At high tide you cannot gather in the shallows without a <a href="item_landing_net.html">landing net</a> (400 yen).</p>
 </section>
-<section id="what_lives_there"><h2>What lives there</h2>
-<p>Black sea bream and octopus come only to a shore with a health of 70 or more.</p>
+<section id="plants_and_animals"><h2>Plants and animals</h2>
+<p><a href="item_kurodai.html">Black sea bream</a> and <a href="item_octopus.html">octopus</a> come only when a shore's health is 70 or more.</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Where</th><th scope="col">What it does</th><th scope="col">Sells</th><th scope="col">Grilled</th></tr></thead>
 <tbody>
-<tr><th scope="row"><span class="thing"><img src="pictures/eelgrass_shoot.png" alt="" />Eelgrass</span></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Plant: feeds the grazers</td><td>-</td><td>-</td></tr>
-<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Plant: feeds the grazers</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span></a></th><td><a href="map.html#tide_flats">Tide flats</a><br /><a href="map.html#shallows">Shallows</a></td><td>Filter: cleans the water</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Filter: cleans the water</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Predator: eats grazers</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Grazer: eats seaweed</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
-<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span></a></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Predator: eats grazers</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
+<tr><th scope="row"><span class="thing"><img src="pictures/eelgrass_shoot.png" alt="" />Eelgrass</span></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Food for other animals</td><td>-</td><td>-</td></tr>
+<tr><th scope="row"><a class="thing" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Food for other animals</td><td><span class="yen">¥25</span></td><td><span class="yen">¥40</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a><br /><a href="map.html#shallows">Shallows</a></td><td>Eats seaweed</td><td><span class="yen">¥60</span></td><td><span class="yen">¥90</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Eats seaweed</td><td><span class="yen">¥45</span></td><td><span class="yen">¥75</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span></a></th><td><a href="map.html#tide_flats">Tide flats</a><br /><a href="map.html#shallows">Shallows</a></td><td>Cleans the water</td><td><span class="yen">¥20</span></td><td><span class="yen">¥35</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span></a></th><td><a href="map.html#rocky_shore">Rocky shore</a></td><td>Cleans the water</td><td><span class="yen">¥50</span></td><td><span class="yen">¥80</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Eats other animals</td><td><span class="yen">¥140</span></td><td><span class="yen">¥195</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span></a></th><td><a href="map.html#shallows">Shallows</a></td><td>Eats seaweed</td><td><span class="yen">¥40</span></td><td><span class="yen">¥55</span></td></tr>
+<tr><th scope="row"><a class="thing" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span></a></th><td><a href="map.html#shallows">Shallows</a><br /><a href="map.html#tide_flats">Tide flats</a></td><td>Eats other animals</td><td><span class="yen">¥120</span></td><td><span class="yen">¥170</span></td></tr>
 </tbody></table></div>
 </section>
 <section id="the_bays_health"><h2>The bay's health</h2>
-<p>The tide flats, the rocky shore and the shallows each have a health from 0 to 100. They start between 10 and 20.</p>
-<p>A shore gains health overnight if you took 2 things or fewer from it that day and no litter lies there: about 2 when it is worn out, 0.8 when it is well.</p>
-<p>Each thing you gather costs 0.5, and seaweed costs double. Each piece of litter costs 0.3 a night.</p>
-<p>Too many grazers, such as sea urchins, wear a shore down. Then taking some helps it.</p>
-<p>Clams, oysters, turban snails, sea urchins and wakame can be put back alive.</p>
+<p>Each shore has a health from 0 to 100: the tide flats, the rocky shore and the shallows. They start between 10 and 20.</p>
+<p>To raise a shore's health, take no more than 2 things from it in a day and pick up all its litter. It then gains health at night: about 2 if it is in poor health, and 0.8 if it is in good health.</p>
+<p>Each thing you take lowers health by 0.5. Seaweed lowers it by twice as much. Each piece of litter lowers it by 0.3 every night.</p>
+<p>Too many <a href="item_sea_urchin.html">sea urchins</a> eat too much seaweed. When that happens, taking some helps the shore.</p>
+<p>You can put living clams, <a href="item_oyster.html">oysters</a>, <a href="item_sazae.html">turban snails</a>, <a href="item_sea_urchin.html">sea urchins</a> and <a href="item_wakame.html">wakame</a> back in the sea.</p>
 </section>
-<section id="bringing_the_bay_back"><h2>Bringing the bay back</h2>
-<p>Eelgrass shoots cost 80 yen. Planted on the tide flats or in the shallows they root in 5 days, and give 0.25 health a night. Up to 8 on each shore.</p>
-<p>A grilled oyster leaves its shell. 6 shells make an oyster reef, for the rocky shore or the shallows. It gives 0.45 health a night. Up to 2 on each shore.</p>
+<section id="helping_the_bay_recover"><h2>Helping the bay recover</h2>
+<p>You can plant eelgrass on the tide flats and in the shallows. Shoots cost 80 yen each. After 5 days, each one adds 0.25 health a night. You can plant 8 on each shore.</p>
+<p>You can build <a href="item_oyster_reef.html">oyster reefs</a> on the rocky shore and in the shallows. Grill <a href="item_oyster.html">oysters</a> to get the shells, and use 6 shells for each reef. Each reef adds 0.45 health a night. You can build 2 on each shore.</p>
 </section>
 <section id="litter"><h2>Litter</h2>
-<p>5 of a kind in a recycling bin (350 yen) become something useful by the next morning.</p>
+<p>Put litter in a <a href="item_recycling_bin.html">recycling bin</a> (350 yen). By the next morning, 5 pieces of the same litter become one useful thing.</p>
 <div class="wide"><table class="sorts">
 <thead><tr><th scope="col">Name</th><th scope="col">Recycles into</th><th scope="col">Sells</th></tr></thead>
 <tbody>
@@ -76,7 +66,9 @@
 </tbody></table></div>
 </section>
 <section id="the_lobster_pot"><h2>The lobster pot</h2>
-<p>Press E near deep water to drop a pot in. Each morning it has a 30% chance of a catch. Sometimes that is litter.</p>
+<p>Hold a <a href="item_lobster_pot.html">lobster pot</a> and press E near deep water to throw it in.</p>
+<p>Each morning there is a 30% chance that it caught something. Sometimes it is litter.</p>
+<p>You catch lobster and <a href="item_octopus.html">octopus</a> only when the average health of the three shores is 70 or more.</p>
 <div class="wide"><table>
 <thead><tr><th scope="col">Name</th><th scope="col">Sells</th><th scope="col">Grilled</th></tr></thead>
 <tbody>

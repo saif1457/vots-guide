@@ -14,43 +14,86 @@
 <search></search>
 <p class="languages"><a lang="en" hreflang="en" href="../map.html">English</a> <span lang="ja" aria-current="true">日本語</span></p>
 </header>
-<nav><a href="index.html">はじめに</a>
-<a href="map.html" aria-current="page">地図</a>
-<a href="seasons.html">季節</a>
+<nav><div class="tabs"><a href="index.html">はじめに</a>
+<a href="map.html" aria-current="page">谷</a>
 <a href="how.html">やりかた</a>
-<a href="crops.html">作物</a>
-<a href="items.html">物とねだん</a>
-<a href="bay.html">海</a>
-<a href="shop.html">店</a>
-<a href="people.html">村の人</a>
-<a href="quests.html">たのみ</a></nav>
-<main>
+<a href="crops.html">物</a>
+<a href="people.html">村</a></div>
+<ul class="pages"><li><a href="map.html" aria-current="page">地図</a></li><li><a href="seasons.html">季節</a></li><li><a href="bay.html">海</a></li></ul></nav>
+<main data-page="map">
 <h1>地図</h1>
 <section class="map">
 <div class="ground"><img src="../pictures/map.png" width="720" height="512" alt="地図" />
-<a class="pin n1" id="house" href="index.html#days_and_seasons" aria-label="あなたの家" title="あなたの家" tabindex="-1" style="left: 34.44%; top: 10.31%">1</a>
-<a class="pin n2" id="shop" href="shop.html" aria-label="渡辺さんの店" title="渡辺さんの店" tabindex="-1" style="left: 16.89%; top: 26.88%">2</a>
-<a class="pin n3" id="stall" href="shop.html#seed_stall" aria-label="無人販売所" title="無人販売所" tabindex="-1" style="left: 66.67%; top: 22.5%">3</a>
-<a class="pin n4" id="box" href="how.html#selling" aria-label="出荷箱" title="出荷箱" tabindex="-1" style="left: 72.67%; top: 25.62%">4</a>
-<a class="pin n5" id="boulder" href="quests.html" aria-label="大岩" title="大岩" tabindex="-1" style="left: 78.67%; top: 25.62%">5</a>
-<a class="pin n6" id="pond" href="crops.html#how_to_grow" aria-label="池" title="池" tabindex="-1" style="left: 62.67%; top: 14.69%">6</a>
-<a class="pin n7" id="racks" href="how.html#drying" aria-label="コンブ干し" title="コンブ干し" tabindex="-1" style="left: 85.56%; top: 58.75%">7</a>
-<a class="pin n8" id="pier" href="bay.html#the_lobster_pot" aria-label="桟橋" title="桟橋" tabindex="-1" style="left: 42.22%; top: 75%">8</a>
-<a class="pin n9" id="tide_flats" href="bay.html#what_lives_there" aria-label="干潟" title="干潟" tabindex="-1" style="left: 26.67%; top: 76.56%">9</a>
-<a class="pin n10" id="rocky_shore" href="bay.html#what_lives_there" aria-label="磯" title="磯" tabindex="-1" style="left: 70%; top: 76.56%">10</a>
-<a class="pin n11" id="shallows" href="bay.html#what_lives_there" aria-label="浅瀬" title="浅瀬" tabindex="-1" style="left: 55.56%; top: 90.63%">11</a></div>
-<div><p>名前をおすと、くわしいページが開きます。地図は潮が引いている時です。</p><ul><li class="n1"><b>1</b><a href="index.html#days_and_seasons">あなたの家</a></li>
-<li class="n2"><b>2</b><a href="shop.html">渡辺さんの店</a></li>
-<li class="n3"><b>3</b><a href="shop.html#seed_stall">無人販売所</a></li>
-<li class="n4"><b>4</b><a href="how.html#selling">出荷箱</a></li>
-<li class="n5"><b>5</b><a href="quests.html">大岩</a></li>
-<li class="n6"><b>6</b><a href="crops.html#how_to_grow">池</a></li>
-<li class="n7"><b>7</b><a href="how.html#drying">コンブ干し</a></li>
-<li class="n8"><b>8</b><a href="bay.html#the_lobster_pot">桟橋</a></li>
-<li class="n9"><b>9</b><a href="bay.html#what_lives_there">干潟</a></li>
-<li class="n10"><b>10</b><a href="bay.html#what_lives_there">磯</a></li>
-<li class="n11"><b>11</b><a href="bay.html#what_lives_there">浅瀬</a></li></ul></div>
+<a class="pin n1" href="#house" aria-label="あなたの家" title="あなたの家" tabindex="-1" style="left: 34.44%; top: 10.31%">1</a>
+<a class="pin n2" href="#shop" aria-label="渡辺さんの店" title="渡辺さんの店" tabindex="-1" style="left: 16.89%; top: 26.88%">2</a>
+<a class="pin n3" href="#stall" aria-label="無人販売所" title="無人販売所" tabindex="-1" style="left: 66.67%; top: 22.5%">3</a>
+<a class="pin n4" href="#box" aria-label="出荷箱" title="出荷箱" tabindex="-1" style="left: 72.67%; top: 25.62%">4</a>
+<a class="pin n5" href="#boulder" aria-label="大岩" title="大岩" tabindex="-1" style="left: 78.67%; top: 25.62%">5</a>
+<a class="pin n6" href="#pond" aria-label="池" title="池" tabindex="-1" style="left: 62.67%; top: 14.69%">6</a>
+<a class="pin n7" href="#racks" aria-label="コンブ干し" title="コンブ干し" tabindex="-1" style="left: 85.56%; top: 58.75%">7</a>
+<a class="pin n8" href="#pier" aria-label="桟橋" title="桟橋" tabindex="-1" style="left: 42.22%; top: 75%">8</a>
+<a class="pin n9" href="#tide_flats" aria-label="干潟" title="干潟" tabindex="-1" style="left: 26.67%; top: 76.56%">9</a>
+<a class="pin n10" href="#rocky_shore" aria-label="磯" title="磯" tabindex="-1" style="left: 70%; top: 76.56%">10</a>
+<a class="pin n11" href="#shallows" aria-label="浅瀬" title="浅瀬" tabindex="-1" style="left: 55.56%; top: 90.63%">11</a></div>
+<div><p>名前か番号をおすと、その場所の話が出ます。地図は潮が引いている時です。</p><ul><li class="n1"><b>1</b><a href="#house">あなたの家</a></li>
+<li class="n2"><b>2</b><a href="#shop">渡辺さんの店</a></li>
+<li class="n3"><b>3</b><a href="#stall">無人販売所</a></li>
+<li class="n4"><b>4</b><a href="#box">出荷箱</a></li>
+<li class="n5"><b>5</b><a href="#boulder">大岩</a></li>
+<li class="n6"><b>6</b><a href="#pond">池</a></li>
+<li class="n7"><b>7</b><a href="#racks">コンブ干し</a></li>
+<li class="n8"><b>8</b><a href="#pier">桟橋</a></li>
+<li class="n9"><b>9</b><a href="#tide_flats">干潟</a></li>
+<li class="n10"><b>10</b><a href="#rocky_shore">磯</a></li>
+<li class="n11"><b>11</b><a href="#shallows">浅瀬</a></li></ul></div>
 </section>
+<section class="place n1" id="house"><h2>1 あなたの家</h2>
+<p>夜は、ふとんで寝ます。中には、かまどと、お茶をいれるやかんもあります。</p>
+<p><a href="index.html#days_and_seasons">くわしく</a></p></section>
+<section class="place n2" id="shop"><h2>2 渡辺さんの店</h2>
+<p>道具や機械を買えます。7:00から16:00まで。嵐と台風の日は休みです。</p>
+<p><a href="shop.html">くわしく</a></p></section>
+<section class="place n3" id="stall"><h2>3 無人販売所</h2>
+<p>今の季節の種と、なえ木、わらを買えます。いつでも開いています。</p>
+<p><a href="shop.html#seed_stall">くわしく</a></p></section>
+<section class="place n4" id="box"><h2>4 出荷箱</h2>
+<p>かばんの物を、ここで売ります。お金はすぐ入ります。</p>
+<p><a href="how.html#selling">くわしく</a></p></section>
+<section class="place n5" id="boulder"><h2>5 大岩</h2>
+<p>東への道をふさいでいます。どかしかたは「たのみ」にありますが、先の事も書いてあります。</p>
+<p><a href="quests.html">くわしく</a></p></section>
+<section class="place n6" id="pond"><h2>6 池</h2>
+<p>じょうろに水を入れます。竹のといで、<a href="item_sprinkler.html">スプリンクラー</a>まで水を引く事もできます。</p>
+<p><a href="crops.html#how_to_grow">くわしく</a></p></section>
+<section class="place n7" id="racks"><h2>7 コンブ干し</h2>
+<p><a href="item_kelp.html">コンブ</a>、<a href="item_wakame.html">ワカメ</a>、<a href="item_yomogi.html">ヨモギ</a>、<a href="item_shiso.html">シソ</a>を干せます。晴れた朝に、かわきます。</p><div class="tiles"><a class="tile" href="item_kelp.html"><img src="../pictures/kelp.png" alt="" /><span>コンブ</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_yomogi.html"><img src="../pictures/yomogi.png" alt="" /><span>ヨモギ</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_shiso.html"><img src="../pictures/shiso.png" alt="" /><span>シソ</span><span class="yen">¥50</span></a></div>
+<p><a href="how.html#drying">くわしく</a></p></section>
+<section class="place n8" id="pier"><h2>8 桟橋</h2>
+<p>ここから深い海へ、かごを入れられます。</p><div class="tiles"><a class="tile" href="item_crab.html"><img src="../pictures/crab.png" alt="" /><span>カニ</span><span class="yen">¥110</span></a>
+<a class="tile" href="item_lobster.html"><img src="../pictures/lobster.png" alt="" /><span>イセエビ</span><span class="yen">¥300</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#the_lobster_pot">くわしく</a></p></section>
+<section class="place n9" id="tide_flats"><h2>9 干潟</h2>
+<p>潮が引くと、歩いてとれます。満潮の時は、海の中です。</p><div class="tiles"><a class="tile" href="item_asari.html"><img src="../pictures/asari.png" alt="" /><span>アサリ</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#plants_and_animals">くわしく</a></p></section>
+<section class="place n10" id="rocky_shore"><h2>10 磯</h2>
+<p>潮が引くと、岩のあいだでとれます。満潮の時は、海の中です。</p><div class="tiles"><a class="tile" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="../pictures/sea_urchin.png" alt="" /><span>ウニ</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_sazae.html"><img src="../pictures/sazae.png" alt="" /><span>サザエ</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_oyster.html"><img src="../pictures/oyster.png" alt="" /><span>カキ</span><span class="yen">¥50</span></a></div>
+<p><a href="bay.html#plants_and_animals">くわしく</a></p></section>
+<section class="place n11" id="shallows"><h2>11 浅瀬</h2>
+<p>潮が引いている時に、とれます。満潮の時は深くなり、たも網がいります。</p><div class="tiles"><a class="tile" href="item_wakame.html"><img src="../pictures/wakame.png" alt="" /><span>ワカメ</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="../pictures/sea_urchin.png" alt="" /><span>ウニ</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_asari.html"><img src="../pictures/asari.png" alt="" /><span>アサリ</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_kurodai.html"><img src="../pictures/kurodai.png" alt="" /><span>クロダイ</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_aigo.html"><img src="../pictures/aigo.png" alt="" /><span>アイゴ</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_octopus.html"><img src="../pictures/octopus.png" alt="" /><span>タコ</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#plants_and_animals">くわしく</a></p></section>
 </main>
 </body>
 </html>

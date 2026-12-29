@@ -14,43 +14,87 @@
 <search></search>
 <p class="languages"><span lang="en" aria-current="true">English</span> <a lang="ja" hreflang="ja" href="ja/map.html">日本語</a></p>
 </header>
-<nav><a href="index.html">Start</a>
-<a href="map.html" aria-current="page">Map</a>
-<a href="seasons.html">Seasons</a>
+<nav><div class="tabs"><a href="index.html">Start</a>
+<a href="map.html" aria-current="page">Valley</a>
 <a href="how.html">How to</a>
-<a href="crops.html">Crops</a>
-<a href="items.html">Items</a>
-<a href="bay.html">The bay</a>
-<a href="shop.html">The shop</a>
-<a href="people.html">People</a>
-<a href="quests.html">Quests</a></nav>
-<main>
+<a href="crops.html">Things</a>
+<a href="people.html">Village</a></div>
+<ul class="pages"><li><a href="map.html" aria-current="page">Map</a></li><li><a href="seasons.html">Seasons</a></li><li><a href="bay.html">The bay</a></li></ul></nav>
+<main data-page="map">
 <h1>Map</h1>
 <section class="map">
 <div class="ground"><img src="pictures/map.png" width="720" height="512" alt="Map" />
-<a class="pin n1" id="house" href="index.html#days_and_seasons" aria-label="Your house" title="Your house" tabindex="-1" style="left: 34.44%; top: 10.31%">1</a>
-<a class="pin n2" id="shop" href="shop.html" aria-label="Watanabe-san's shop" title="Watanabe-san's shop" tabindex="-1" style="left: 16.89%; top: 26.88%">2</a>
-<a class="pin n3" id="stall" href="shop.html#seed_stall" aria-label="Seed stall" title="Seed stall" tabindex="-1" style="left: 66.67%; top: 22.5%">3</a>
-<a class="pin n4" id="box" href="how.html#selling" aria-label="Shipping box" title="Shipping box" tabindex="-1" style="left: 72.67%; top: 25.62%">4</a>
-<a class="pin n5" id="boulder" href="quests.html" aria-label="Great boulder" title="Great boulder" tabindex="-1" style="left: 78.67%; top: 25.62%">5</a>
-<a class="pin n6" id="pond" href="crops.html#how_to_grow" aria-label="Pond" title="Pond" tabindex="-1" style="left: 62.67%; top: 14.69%">6</a>
-<a class="pin n7" id="racks" href="how.html#drying" aria-label="Kelp racks" title="Kelp racks" tabindex="-1" style="left: 85.56%; top: 58.75%">7</a>
-<a class="pin n8" id="pier" href="bay.html#the_lobster_pot" aria-label="Pier" title="Pier" tabindex="-1" style="left: 42.22%; top: 75%">8</a>
-<a class="pin n9" id="tide_flats" href="bay.html#what_lives_there" aria-label="Tide flats" title="Tide flats" tabindex="-1" style="left: 26.67%; top: 76.56%">9</a>
-<a class="pin n10" id="rocky_shore" href="bay.html#what_lives_there" aria-label="Rocky shore" title="Rocky shore" tabindex="-1" style="left: 70%; top: 76.56%">10</a>
-<a class="pin n11" id="shallows" href="bay.html#what_lives_there" aria-label="Shallows" title="Shallows" tabindex="-1" style="left: 55.56%; top: 90.63%">11</a></div>
-<div><p>Click a place to read about it. The tide is out in this picture.</p><ul><li class="n1"><b>1</b><a href="index.html#days_and_seasons">Your house</a></li>
-<li class="n2"><b>2</b><a href="shop.html">Watanabe-san's shop</a></li>
-<li class="n3"><b>3</b><a href="shop.html#seed_stall">Seed stall</a></li>
-<li class="n4"><b>4</b><a href="how.html#selling">Shipping box</a></li>
-<li class="n5"><b>5</b><a href="quests.html">Great boulder</a></li>
-<li class="n6"><b>6</b><a href="crops.html#how_to_grow">Pond</a></li>
-<li class="n7"><b>7</b><a href="how.html#drying">Kelp racks</a></li>
-<li class="n8"><b>8</b><a href="bay.html#the_lobster_pot">Pier</a></li>
-<li class="n9"><b>9</b><a href="bay.html#what_lives_there">Tide flats</a></li>
-<li class="n10"><b>10</b><a href="bay.html#what_lives_there">Rocky shore</a></li>
-<li class="n11"><b>11</b><a href="bay.html#what_lives_there">Shallows</a></li></ul></div>
+<a class="pin n1" href="#house" aria-label="Your house" title="Your house" tabindex="-1" style="left: 34.44%; top: 10.31%">1</a>
+<a class="pin n2" href="#shop" aria-label="Watanabe-san's shop" title="Watanabe-san's shop" tabindex="-1" style="left: 16.89%; top: 26.88%">2</a>
+<a class="pin n3" href="#stall" aria-label="Seed stall" title="Seed stall" tabindex="-1" style="left: 66.67%; top: 22.5%">3</a>
+<a class="pin n4" href="#box" aria-label="Shipping box" title="Shipping box" tabindex="-1" style="left: 72.67%; top: 25.62%">4</a>
+<a class="pin n5" href="#boulder" aria-label="Great boulder" title="Great boulder" tabindex="-1" style="left: 78.67%; top: 25.62%">5</a>
+<a class="pin n6" href="#pond" aria-label="Pond" title="Pond" tabindex="-1" style="left: 62.67%; top: 14.69%">6</a>
+<a class="pin n7" href="#racks" aria-label="Kelp racks" title="Kelp racks" tabindex="-1" style="left: 85.56%; top: 58.75%">7</a>
+<a class="pin n8" href="#pier" aria-label="Pier" title="Pier" tabindex="-1" style="left: 42.22%; top: 75%">8</a>
+<a class="pin n9" href="#tide_flats" aria-label="Tide flats" title="Tide flats" tabindex="-1" style="left: 26.67%; top: 76.56%">9</a>
+<a class="pin n10" href="#rocky_shore" aria-label="Rocky shore" title="Rocky shore" tabindex="-1" style="left: 70%; top: 76.56%">10</a>
+<a class="pin n11" href="#shallows" aria-label="Shallows" title="Shallows" tabindex="-1" style="left: 55.56%; top: 90.63%">11</a></div>
+<div><p>Click a number or a name to read about that place.</p>
+<p>The picture shows low tide.</p><ul><li class="n1"><b>1</b><a href="#house">Your house</a></li>
+<li class="n2"><b>2</b><a href="#shop">Watanabe-san's shop</a></li>
+<li class="n3"><b>3</b><a href="#stall">Seed stall</a></li>
+<li class="n4"><b>4</b><a href="#box">Shipping box</a></li>
+<li class="n5"><b>5</b><a href="#boulder">Great boulder</a></li>
+<li class="n6"><b>6</b><a href="#pond">Pond</a></li>
+<li class="n7"><b>7</b><a href="#racks">Kelp racks</a></li>
+<li class="n8"><b>8</b><a href="#pier">Pier</a></li>
+<li class="n9"><b>9</b><a href="#tide_flats">Tide flats</a></li>
+<li class="n10"><b>10</b><a href="#rocky_shore">Rocky shore</a></li>
+<li class="n11"><b>11</b><a href="#shallows">Shallows</a></li></ul></div>
 </section>
+<section class="place n1" id="house"><h2>1 Your house</h2>
+<p>Go to bed here to end the day. You can also cook on the stove and make tea.</p>
+<p><a href="index.html#days_and_seasons">Read more</a></p></section>
+<section class="place n2" id="shop"><h2>2 Watanabe-san's shop</h2>
+<p>Buy tools and machines here. Open from 7:00 to 16:00. Closed in a storm or typhoon.</p>
+<p><a href="shop.html">Read more</a></p></section>
+<section class="place n3" id="stall"><h2>3 Seed stall</h2>
+<p>Buy seeds, saplings and <a href="item_straw.html">straw</a> here. It is always open.</p>
+<p><a href="shop.html#seed_stall">Read more</a></p></section>
+<section class="place n4" id="box"><h2>4 Shipping box</h2>
+<p>Sell things here. You get the money at once.</p>
+<p><a href="how.html#selling">Read more</a></p></section>
+<section class="place n5" id="boulder"><h2>5 Great boulder</h2>
+<p>This <a href="item_stone.html">stone</a> blocks the road east. The Quests page explains how to clear it, and shows what happens later in the game.</p>
+<p><a href="quests.html">Read more</a></p></section>
+<section class="place n6" id="pond"><h2>6 Pond</h2>
+<p>Fill your watering can here. You can also use <a href="item_pipe.html">bamboo pipe</a> to bring the water to a <a href="item_sprinkler.html">sprinkler</a>.</p>
+<p><a href="crops.html#how_to_grow">Read more</a></p></section>
+<section class="place n7" id="racks"><h2>7 Kelp racks</h2>
+<p>Dry <a href="item_kelp.html">kelp</a>, <a href="item_wakame.html">wakame</a>, <a href="item_yomogi.html">mugwort</a> and <a href="item_shiso.html">shiso</a> here. It takes one sunny morning.</p><div class="tiles"><a class="tile" href="item_kelp.html"><img src="pictures/kelp.png" alt="" /><span>Kelp</span><span class="yen">¥30</span></a>
+<a class="tile" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_yomogi.html"><img src="pictures/yomogi.png" alt="" /><span>Mugwort</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_shiso.html"><img src="pictures/shiso.png" alt="" /><span>Shiso</span><span class="yen">¥50</span></a></div>
+<p><a href="how.html#drying">Read more</a></p></section>
+<section class="place n8" id="pier"><h2>8 Pier</h2>
+<p>Throw a <a href="item_lobster_pot.html">lobster pot</a> into the deep water from here.</p><div class="tiles"><a class="tile" href="item_crab.html"><img src="pictures/crab.png" alt="" /><span>Crab</span><span class="yen">¥110</span></a>
+<a class="tile" href="item_lobster.html"><img src="pictures/lobster.png" alt="" /><span>Spiny lobster</span><span class="yen">¥300</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#the_lobster_pot">Read more</a></p></section>
+<section class="place n9" id="tide_flats"><h2>9 Tide flats</h2>
+<p>Come here at low tide. The sea covers it at high tide.</p><div class="tiles"><a class="tile" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#plants_and_animals">Read more</a></p></section>
+<section class="place n10" id="rocky_shore"><h2>10 Rocky shore</h2>
+<p>Come here at low tide. The sea covers it at high tide.</p><div class="tiles"><a class="tile" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_sazae.html"><img src="pictures/sazae.png" alt="" /><span>Turban snail</span><span class="yen">¥45</span></a>
+<a class="tile" href="item_oyster.html"><img src="pictures/oyster.png" alt="" /><span>Oyster</span><span class="yen">¥50</span></a></div>
+<p><a href="bay.html#plants_and_animals">Read more</a></p></section>
+<section class="place n11" id="shallows"><h2>11 Shallows</h2>
+<p>Come here at low tide. At high tide you need a <a href="item_landing_net.html">landing net</a>.</p><div class="tiles"><a class="tile" href="item_wakame.html"><img src="pictures/wakame.png" alt="" /><span>Wakame</span><span class="yen">¥25</span></a>
+<a class="tile" href="item_sea_urchin.html"><img src="pictures/sea_urchin.png" alt="" /><span>Sea urchin</span><span class="yen">¥60</span></a>
+<a class="tile" href="item_asari.html"><img src="pictures/asari.png" alt="" /><span>Asari clams</span><span class="yen">¥20</span></a>
+<a class="tile" href="item_kurodai.html"><img src="pictures/kurodai.png" alt="" /><span>Black sea bream</span><span class="yen">¥140</span></a>
+<a class="tile" href="item_aigo.html"><img src="pictures/aigo.png" alt="" /><span>Rabbitfish</span><span class="yen">¥40</span></a>
+<a class="tile" href="item_octopus.html"><img src="pictures/octopus.png" alt="" /><span>Octopus</span><span class="yen">¥120</span></a></div>
+<p><a href="bay.html#plants_and_animals">Read more</a></p></section>
 </main>
 </body>
 </html>
