@@ -112,7 +112,9 @@ figcaption .lit_then { animation-delay: -3s; }
   figcaption .lit_first { animation: none; } figcaption .lit_then { animation: none; background: #4a2f14; color: #ffdd55; }
 }
 figure + p, figure + ol { margin-top: 16px; }
-.news { margin: 0; padding-left: 32px; }
+.news { margin: 0 0 16px; padding-left: 32px; }
+.news b { font-family: var(--heavy); font-weight: 400; }
+.day h3 { margin: 0 0 4px; color: #8a5a2c; }
 .banner { display: block; height: 260px; margin: 0 0 16px; border: 4px solid #4a2f14; overflow: hidden; }
 .banner img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; image-rendering: auto; }
 .steps { padding: 0; list-style: none; }
