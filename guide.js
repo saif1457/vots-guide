@@ -77,7 +77,15 @@ for (const table of document.querySelectorAll('table.sorts')) {
 const today = document.querySelector('.today');
 if (today) {
   today.hidden = false;
-  today.querySelector('input').addEventListener('input', ({ target: { valueAsNumber: day } }) => {
+  today.querySelector('input').addEventListener('input', ({ target: { valueAsNumber: typed, max } }) => {
+    const day = typed >= 1 && typed <= max ? typed : NaN; // a season has no other days: anything else shows the whole list
     for (const { dataset, parentElement } of document.querySelectorAll('[data-to]')) parentElement.parentElement.hidden = day > dataset.to || day < (dataset.from ?? 0);
+    // said in words as well: on many days nothing is too late, and a list that stays the same looks like a box that does nothing
+    for (const answer of document.querySelectorAll('.answer')) {
+      const season = answer.closest('section');
+      const late = [...season.querySelectorAll('tr[hidden] th')].map((name) => name.textContent.trim());
+      answer.hidden = !day;
+      answer.textContent = (late.length ? today.dataset.late : today.dataset.all).replace('{season}', season.querySelector('h2').textContent).replace('{day}', day).replace('{names}', late.join(document.documentElement.lang === 'ja' ? '、' : ', '));
+    }
   });
 }
