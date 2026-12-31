@@ -198,4 +198,6 @@ kbd { padding: 0 8px; border: 2px solid #8a7f68; background: #fdf6e3; font: inhe
   .thing img, .tile img { width: 16px; height: 16px; } .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .tile { gap: 6px; padding: 4px; }
   search { order: 1; flex-basis: 100%; margin-bottom: 8px; } .big img { width: 64px; height: 64px; } .field { --t: 32px; } .window { image-rendering: auto; } th button::after { margin-top: 4px; } main a, a.thing span { text-underline-offset: 4px; }
   .sky { width: 20px; height: 20px; background-position-x: calc(var(--at) * -20px); }
+  /* more to the side: a shade on the right edge of a table, which the card's own colour (it moves with the table) covers at its end */
+  .wide { background: linear-gradient(#f3dcae, #f3dcae) 100% 0 / 24px 100% no-repeat local, linear-gradient(to right, transparent, #8a5a2c) 100% 0 / 24px 100% no-repeat; }
 }
