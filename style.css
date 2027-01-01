@@ -8,13 +8,14 @@
 :root { --face: "Valley Pixel", "Valley Marks", "DotGothic16 Words", Unifont, monospace; --heavy: "Valley Heavy", "Valley Heavy Marks", "Valley Pixel", "Valley Marks", "DotGothic16 Words", Unifont, monospace; }
 :lang(ja) { --face: DotGothic16, Unifont, monospace; --heavy: DotGothic16, Unifont, monospace; line-break: strict; }
 * { box-sizing: border-box; font-synthesis: none; -webkit-font-smoothing: none; }
-body { margin: 0 auto; max-width: 1160px; padding: 16px; background: #10141c; color: #4a2f14; font: 32px/40px var(--face); }
+/* (24: 32 was too big to read at a desk and 16 too small on a phone; a dense screen carries the half step) */
+body { margin: 0 auto; max-width: 1160px; padding: 16px; background: #10141c; color: #4a2f14; font: 24px/32px var(--face); }
 img, .sky { image-rendering: pixelated; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; color: #fdf6e3; }
 header p { margin: 0 0 16px; }
 h1, h2, .title, thead th { font-family: var(--heavy); font-weight: 400; }
-h1, h2 { margin: 0 0 12px; font-size: 32px; line-height: 40px; }
-h1 { font-size: 48px; line-height: 56px; }
+h1, h2 { margin: 0 0 12px; font-size: 24px; line-height: 32px; }
+h1 { font-size: 32px; line-height: 40px; }
 a { color: inherit; }
 .languages a { color: #ffdd55; }
 .languages span { opacity: 0.7; }
@@ -187,13 +188,12 @@ section > details > summary { font-family: var(--heavy); }
 summary:hover .bar { color: #fdf6e3; }
 details[open] > summary .bar { background: none; color: transparent; }
 details[open] > summary { margin-bottom: 12px; }
-h3 { margin: 0 0 8px; font: 32px/40px var(--heavy); }
+h3 { margin: 0 0 8px; font: 24px/32px var(--heavy); }
 .yen { white-space: nowrap; }
 kbd { padding: 0 8px; border: 2px solid #8a7f68; background: #fdf6e3; font: inherit; white-space: nowrap; }
 @media (max-width: 800px) {
   .tabs { padding: 0 4px; gap: 2px; } .tabs a { padding: 8px 2px 4px; } .pages { padding: 4px; } .pages a { padding: 4px 10px; }
-  body { padding: 4px; font-size: 16px; line-height: 24px; }
-  h2, h3 { font-size: 16px; line-height: 24px; } h1 { font-size: 32px; line-height: 40px; }
+  body { padding: 4px; } .wide { font-size: 16px; line-height: 24px; }
   main { padding: 0; } section { padding: 4px; } th, td { padding-right: 10px; } .thing { gap: 6px; }
   .thing img, .tile img { width: 16px; height: 16px; } .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .tile { gap: 6px; padding: 4px; }
   search { order: 1; flex-basis: 100%; margin-bottom: 8px; } .big img { width: 64px; height: 64px; } .field { --t: 32px; } .window { image-rendering: auto; } th button::after { margin-top: 4px; } main a, a.thing span { text-underline-offset: 4px; }
