@@ -46,7 +46,7 @@ box.addEventListener('keydown', (event) => {
   if (event.key === 'Enter' && at === 0) stops[1]?.click();
   else if (event.key === 'ArrowDown') stops[Math.min(at + 1, stops.length - 1)].focus();
   else if (event.key === 'ArrowUp') stops[Math.max(at - 1, 0)].focus();
-  else if (event.key === 'Escape') { input.focus(); list.hidden = true; } else return;
+  else return;
   event.preventDefault();
 });
 document.addEventListener('click', (event) => { if (!box.contains(event.target)) list.hidden = true; });
