@@ -80,7 +80,7 @@ figure { width: max-content; margin: 0; }
 .field.water u { border-color: #8fd0ff; }
 .field em { position: absolute; width: var(--t); height: var(--t); }
 .field .wide_fence { width: calc(3 * var(--t)); background-size: 100% 100%; image-rendering: pixelated; }
-.field .pipe { height: 12px; margin-top: calc(var(--t) - 14px); border: solid #6a7a3a; border-width: 3px 0; background: #b8c070; }
+.field .pipe { height: 12px; margin-top: calc(var(--t) - 14px); border: solid #9ba760; border-width: 3px 0; background: #6d844a; }
 .field .pipe.full, .field > .pipe { background: #62b4d2; }
 .field .hole { height: 16px; margin-top: calc(var(--t) - 16px); border: 3px dashed #c03a2c; }
 .field .ground_tile { background-image: url("pictures/tiles.png"); }
